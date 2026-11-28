@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "refer.is",
+  "url": "https://refer.is/pricing?utm_source=github&utm_medium=deal-list&utm_campaign=bfcm-2026&utm_content=gfe",
+  "categories": [
+    "marketing-seo",
+    "developer-tools"
+  ],
+  "description": "Link shortener with QR codes and click analytics.",
+  "offer": "30% off all paid plans for new customers with code **BF2026**",
+  "couponCodes": [
+    "BF2026"
+  ],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T00:55:39+08:00"
+}
