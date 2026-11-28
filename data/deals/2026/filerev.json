@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Filerev",
+  "url": "https://filerev.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=cyber30&utm_content=greatfrontend",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Find and delete duplicate files in Google Drive, then bulk delete whatever else is filling your storage.",
+  "offer": "30% off the first billing period for new customers on any paid monthly or yearly plan with code **CYBER30** (e.g. Standard yearly $96 → $67.20 for the first year)",
+  "couponCodes": [
+    "CYBER30"
+  ],
+  "validity": "Nov 28 to Dec 4, 2026, 11:59 PM ET",
+  "latest": true,
+  "addedAt": "2026-11-29T03:55:05+08:00"
+}
