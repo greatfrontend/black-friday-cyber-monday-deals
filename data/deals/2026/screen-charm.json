@@ -1,0 +1,13 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Screen Charm",
+  "url": "https://screencharm.com",
+  "categories": [
+    "screen-capture"
+  ],
+  "description": "Mac screen recorder with auto-zoom on clicks, a smooth cursor, auto captions, vertical exports, and 4K export.",
+  "offer": "39% off the $79 lifetime deal (~$49; regular $149). No promo code; applied automatically.",
+  "couponCodes": [],
+  "validity": "Nov 27 – Dec 1, 2026",
+  "latest": null
+}
