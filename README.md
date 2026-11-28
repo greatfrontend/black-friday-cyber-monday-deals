@@ -129,11 +129,11 @@ Get a **homepage hero slot**, a **pinned deal** with a Sponsored badge, and a me
 
 | **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
 | :- | :- | :- | :- | :- |
-| [OpenLLM](https://openllm.sh/pricing) | Connect your AI subscriptions, local models and API keys once and use them in any app on any machine. | 50% off OpenLLM Pro for the first 2 months ($15/mo instead of $30/mo) for new and free accounts, no code needed | Nov 27 to Dec 4, 2026, 23:59 UTC | ✅ |
 | [BoltAI](https://boltai.com) | Switch between top AI services and local models. All from a single native app on your Mac | About 40% off one-time licenses with code **BFCM2026**. Pro $99 to $59, Pro+ $199 to $119, and Lifetime $399 to $239 | Ends Dec 1 | ✅ |
 | [GoStudio.ai](https://www.gostudio.ai/?ref=greatfrontend) | Create custom, studio-quality AI headshots and branded portraits in minutes—perfect for founders, creators, and professionals who want high-credibility visuals without photoshoots | 30% off | Ends Dec 1 | ✅ |
 | [inReels.ai](https://www.inreels.ai) | Create stunning videos in seconds using AI. Turn text, PDFs, or images into videos. Repurpose content for YouTube, TikTok, Reels, and more | **BLACKFRIDAY2026** - 50% off yearly plans | Ends about Dec 1 | ✅ |
 | [SharpAPI](https://sharpapi.com/en/pricing) | AI workflow automation API for product descriptions, resume parsing, job match scoring, SEO tags, and more | **BF2026** - 40% off every plan, valid 12 months | Ends Nov 30 | ✅ |
+| [Creative Tim](https://www.creative-tim.com/ui/black-friday-2026) | UI kits, templates and AI app-building kits; the Black Friday bundle includes AI kits, templates and App Builder credits. | Black Friday bundles from $129 one-time (up to 79% off), limited quantity | Through Nov 29 | ✅ |
 
 <!-- category-link -->
 [View all AI-powered tools for developers deals](https://ctrlfriday.com/?category=ai-powered-tools-for-developers&year=2026#deals)
