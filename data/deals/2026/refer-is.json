@@ -7,10 +7,11 @@
     "developer-tools"
   ],
   "description": "Link shortener with QR codes and click analytics.",
-  "offer": "30% off all plans with code **BF2026**",
+  "offer": "30% off all paid plans for new customers with code **BF2026**",
   "couponCodes": [
     "BF2026"
   ],
   "validity": "Ends Dec 1, 2026",
-  "latest": null
+  "latest": null,
+  "addedAt": "2026-11-29T00:55:39+08:00"
 }
