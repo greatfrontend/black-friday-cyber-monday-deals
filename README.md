@@ -274,11 +274,11 @@ Get a **homepage hero slot**, a **pinned deal** with a Sponsored badge, and a me
 
 | **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
 | :- | :- | :- | :- | :- |
-| [Filerev](https://filerev.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=cyber30&utm_content=greatfrontend) | Find and delete duplicate files in Google Drive, then bulk delete whatever else is filling your storage. | 30% off the first billing period for new customers on any paid monthly or yearly plan with code **CYBER30** (e.g. Standard yearly $96 → $67.20 for the first year) | Nov 28 to Dec 4, 2026, 11:59 PM ET | ✅ |
 | [anon.li](https://anon.li/pricing) | Use email aliases and encrypted sharing tools from an open-source privacy service. | 40% off all paid plans for 12 months with code **BLKFRI40** at card checkout (e.g. Plus yearly $69.49 → $41.69, Pro yearly $89.89 → $53.93 for the first year) | Nov 2 to Dec 6, 2026 | ✅ |
 | [AudioBo](https://apps.apple.com/us/app/audiobo-m4b-audiobook-maker/id6754019673) | Package audio files as M4B audiobooks with chapters and metadata. | 50% off the app, a one-time purchase: $9.99 → $4.99, no code needed (Mac App Store price) | Nov 26 to Dec 1, 2026 | ✅ |
 | [AudioRecorder.app](https://apps.apple.com/app/apple-store/id6742782372) | Record system and microphone sound from a Mac. | 60% off the Lifetime unlock: $24.99 → $9.99, one-time purchase on the Mac App Store, applied automatically, no code needed | Nov 20 to Dec 1, 2026 | ✅ |
 | [Aurio](https://aurio.dev/) | Reduce background noise from the Mac microphone in calls. | 25% off, $30 (was $40) for the app to keep plus a year of updates, with code **BLACKFRIDAY26** | Nov 24 to Dec 1, 2026 | ✅ |
+| [BatchSet](https://batchset.com/pricing) | Process batches of images and PDFs in a browser. | 50% off Seller plan for 3 months with code **BFCM26** ($9 → $4.50/mo, Nov 26 - Dec 2, 2026) | Nov 26 to Dec 2, 2026 | ✅ |
 
 <!-- category-link -->
 [View all Utilities deals](https://ctrlfriday.com/?category=utilities&year=2026#deals)
