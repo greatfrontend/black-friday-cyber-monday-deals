@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "LurkAPI",
+  "url": "https://lurkapi.com/pricing",
+  "categories": [
+    "developer-tools"
+  ],
+  "description": "A web data API sold in prepaid credit packs.",
+  "offer": "30% off Pro credits ($27.30 instead of $39) and 20% off Growth credits ($236 instead of $295).",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026 at 08:00 UTC",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

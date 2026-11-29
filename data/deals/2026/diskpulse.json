@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "DiskPulse",
+  "url": "https://apps.apple.com/us/app/diskpulse/id6761638331",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Monitor which folders are consuming disk space from the Mac menu bar.",
+  "offer": "80% off in the App Store.",
+  "couponCodes": [],
+  "validity": "Nov 27 to Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "ShotJar",
+  "url": "https://shotjar.app/",
+  "categories": [
+    "screen-capture"
+  ],
+  "description": "Capture and organize screenshots on Mac.",
+  "offer": "$9 for a one-time license covering up to three Macs, then $24.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

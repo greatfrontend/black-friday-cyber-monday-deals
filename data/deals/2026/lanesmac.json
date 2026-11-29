@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "LanesMac",
+  "url": "https://lanesmac.com/",
+  "categories": [
+    "desktop-customization"
+  ],
+  "description": "Scrolling tiling window manager for macOS.",
+  "offer": "30% off every license tier, from one to 20 Macs.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

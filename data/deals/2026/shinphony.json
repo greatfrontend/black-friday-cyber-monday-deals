@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Shinphony",
+  "url": "https://shinphony.app/",
+  "categories": [
+    "developer-tools"
+  ],
+  "description": "SSH terminal for accessing your own computers from an iPhone or iPad.",
+  "offer": "50% off the one-time purchase ($9.99 instead of $19.99). Includes a 14-day free trial.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

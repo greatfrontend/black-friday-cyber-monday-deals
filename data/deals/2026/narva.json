@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Narva",
+  "url": "https://narva.app/",
+  "categories": [
+    "design-tools",
+    "general-ai-tools"
+  ],
+  "description": "Turn a topic, script, or voiceover into a YouTube video with generated visuals and captions.",
+  "offer": "30% off the first month of any plan with code **NARVA30**.",
+  "couponCodes": [
+    "NARVA30"
+  ],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

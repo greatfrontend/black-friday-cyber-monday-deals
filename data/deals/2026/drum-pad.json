@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Drum Pad",
+  "url": "https://plastic.audio/drum-pad/",
+  "categories": [
+    "design-tools"
+  ],
+  "description": "Play drum sounds from the Mac menu bar.",
+  "offer": "$12 instead of $19 for the one-time license.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

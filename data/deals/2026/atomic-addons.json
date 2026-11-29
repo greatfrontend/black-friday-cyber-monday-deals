@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Atomic Addons",
+  "url": "https://atomicaddons.com/deals/",
+  "categories": [
+    "developer-tools"
+  ],
+  "description": "WordPress extensions for Elementor and WooCommerce.",
+  "offer": "50% off selected WordPress plugins. Use the product-specific code shown on the offer page.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026 at 11:59 p.m. Asia/Dhaka time",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

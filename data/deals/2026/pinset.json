@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "PinSet",
+  "url": "https://getpinset.com/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Find settings on Mac by describing what you want to change.",
+  "offer": "$4.99 instead of $9.99 during the sale.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

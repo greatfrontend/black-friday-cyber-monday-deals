@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Meli",
+  "url": "https://trymeli.app/",
+  "categories": [
+    "finance-tools"
+  ],
+  "description": "Turn transaction notifications into spending summaries and budgets on Mac.",
+  "offer": "60% off Meli Pro Annual.",
+  "couponCodes": [],
+  "validity": "Ends Dec 4, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

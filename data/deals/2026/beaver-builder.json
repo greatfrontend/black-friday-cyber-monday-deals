@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Beaver Builder",
+  "url": "https://www.wpbeaverbuilder.com/black-friday-2026/",
+  "categories": [
+    "developer-tools"
+  ],
+  "description": "Visual page builder and theme tools for WordPress.",
+  "offer": "50% off in the Black Friday sale.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

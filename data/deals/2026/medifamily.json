@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "MediFamily",
+  "url": "https://apps.apple.com/us/app/medifamily-health-organizer/id6810080893",
+  "categories": [
+    "health-and-fitness"
+  ],
+  "description": "Organize family medication reminders, stock, and health notes.",
+  "offer": "70% off Lifetime Pro with Family Sharing.",
+  "couponCodes": [],
+  "validity": "Nov 23 to Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

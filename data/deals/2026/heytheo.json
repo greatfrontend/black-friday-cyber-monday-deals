@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "HeyTheo",
+  "url": "https://heytheo.io/pricing",
+  "categories": [
+    "finance-tools"
+  ],
+  "description": "Research dividend stocks, companies, and portfolios.",
+  "offer": "New subscribers get 65% off the first year of Pro and Pro Max or 30% off their first month on monthly plans. Ultra annual is $179.99 for the first year (regularly $899.99).",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026 at 11:59 p.m. ET",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

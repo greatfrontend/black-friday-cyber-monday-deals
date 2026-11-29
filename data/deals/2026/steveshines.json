@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "SteveShines Windows Apps",
+  "url": "https://steveshines.com/offers/black-friday/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Windows utilities for file downloads and other desktop tasks.",
+  "offer": "Up to 50% off Pro upgrades for nine apps on the Microsoft Store.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

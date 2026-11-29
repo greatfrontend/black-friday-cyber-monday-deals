@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "APU Software",
+  "url": "https://apu.software/",
+  "categories": [
+    "design-tools"
+  ],
+  "description": "Audio processing plug-ins for mixing and mastering.",
+  "offer": "40% off in the Black Friday sale, applied at checkout.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

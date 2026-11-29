@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Billstack",
+  "url": "https://kendeepp.gumroad.com/l/qrzrsa",
+  "categories": [
+    "ui-kits-starter-kits"
+  ],
+  "description": "Laravel Livewire components for building invoice and billing portals.",
+  "offer": "30% off with code **BF30** ($20.30 instead of $29).",
+  "couponCodes": [
+    "BF30"
+  ],
+  "validity": "Ends Dec 1, 2026 at 11:59 p.m. PT",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "WebToffee",
+  "url": "https://www.webtoffee.com/plugins/",
+  "categories": [
+    "developer-tools"
+  ],
+  "description": "WooCommerce plugins for imports, invoices, gift cards, and product feeds.",
+  "offer": "50% off eligible plugins with code **BFCM502026**.",
+  "couponCodes": [
+    "BFCM502026"
+  ],
+  "validity": "Limited-time offer",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

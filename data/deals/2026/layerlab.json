@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "LayerLab",
+  "url": "https://layerlab.io/",
+  "categories": [
+    "design-kits"
+  ],
+  "description": "2D and 3D game assets, including icons and game UI for Unity.",
+  "offer": "Up to 70% off selected game assets.",
+  "couponCodes": [],
+  "validity": "Limited-time offer",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

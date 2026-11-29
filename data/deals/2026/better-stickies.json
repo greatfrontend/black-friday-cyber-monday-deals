@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Better Stickies",
+  "url": "https://betterstickies.com/",
+  "categories": [
+    "productivity-tools"
+  ],
+  "description": "Keep sticky notes on the desktop or dock them to the edge of the screen.",
+  "offer": "20% off Premium ($7.99 instead of $9.99) during the release and holiday sale.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

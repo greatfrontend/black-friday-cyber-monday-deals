@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "SKETCHTALK",
+  "url": "https://apps.apple.com/us/app/sketchtalk-draw-to-ai/id6823101740",
+  "categories": [
+    "developer-tools",
+    "screen-capture"
+  ],
+  "description": "Annotate a live app or website on Mac to show Claude Code what to change.",
+  "offer": "Unlimited Ink is $6.99 instead of $9.99 in the App Store.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

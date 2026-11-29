@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Aigli",
+  "url": "https://apps.apple.com/us/app/aigli-photo-video-editor/id6756179374",
+  "categories": [
+    "design-tools"
+  ],
+  "description": "Edit photos and videos with layers and a multi-track timeline on iPhone.",
+  "offer": "50% off the lifetime license in the App Store.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

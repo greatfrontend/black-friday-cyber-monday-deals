@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "GlowLink",
+  "url": "https://useglowlink.com/",
+  "categories": [
+    "productivity-tools"
+  ],
+  "description": "A bundle of standalone apps for personal and small-business tasks.",
+  "offer": "$149 once for all ten tools, then $199. The apps cost $440 bought separately.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

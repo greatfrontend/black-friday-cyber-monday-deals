@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "MiniLabs",
+  "url": "https://minilabs.cc/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Desktop apps for search, window management, and other everyday tasks.",
+  "offer": "50% off all apps downloaded from the website with code **LABSBF50**.",
+  "couponCodes": [
+    "LABSBF50"
+  ],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "iToo Software",
+  "url": "https://www.itoosoft.com/",
+  "categories": [
+    "design-tools"
+  ],
+  "description": "3ds Max tools for scattering vegetation and generating complex layouts.",
+  "offer": "Up to 40% off new licenses, bundles, and asset collections.",
+  "couponCodes": [],
+  "validity": "Nov 23 to Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

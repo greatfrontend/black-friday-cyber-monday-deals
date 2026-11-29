@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "StartMail",
+  "url": "https://www.startmail.com/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Private email with encryption and disposable aliases.",
+  "offer": "50% off annual plans plus three extra months. Includes a seven-day trial.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

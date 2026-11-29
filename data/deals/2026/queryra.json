@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Queryra",
+  "url": "https://queryra.com/blog/black-friday-six-months-free",
+  "categories": [
+    "general-ai-tools"
+  ],
+  "description": "Search the web using AI summaries and source links.",
+  "offer": "Get 1,000 extra AI searches per month for six months by joining the Black Friday Club. No card or code needed.",
+  "couponCodes": [],
+  "validity": "Nov 23 to Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

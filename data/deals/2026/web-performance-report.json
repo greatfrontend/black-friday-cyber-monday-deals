@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Web Performance Report",
+  "url": "https://webperformancereport.com/plans/",
+  "categories": [
+    "developer-tools"
+  ],
+  "description": "Send automated website performance reports to team members.",
+  "offer": "50% off any paid plan for 12 months with code **BLACK50**.",
+  "couponCodes": [
+    "BLACK50"
+  ],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

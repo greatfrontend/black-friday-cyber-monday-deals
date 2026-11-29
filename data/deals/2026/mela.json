@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Mela",
+  "url": "https://apps.apple.com/us/app/mela-auv3-synth-fx-midi/id1668299428",
+  "categories": [
+    "design-tools"
+  ],
+  "description": "Modular synthesizer, audio effects, and MIDI tools for iOS and macOS.",
+  "offer": "60% off all Collections in the App Store.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

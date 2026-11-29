@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "SnipMark",
+  "url": "https://arelunio.com/snipmark/",
+  "categories": [
+    "screen-capture"
+  ],
+  "description": "Capture and annotate screenshots on Mac.",
+  "offer": "50% off Pro Lifetime ($4.99 instead of $9.99).",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

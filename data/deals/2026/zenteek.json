@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Zenteek",
+  "url": "https://zenteek.app/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Play and organize a local music library on Mac.",
+  "offer": "The lifetime license is listed at $59 instead of $79. Checkout prices may vary by region.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

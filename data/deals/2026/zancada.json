@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Zancada",
+  "url": "https://apps.apple.com/us/app/zancada-walking-pad-treadmill/id6829781795",
+  "categories": [
+    "health-and-fitness"
+  ],
+  "description": "Control a walking pad and save activity to Apple Health.",
+  "offer": "25% off the one-time purchase in the App Store.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

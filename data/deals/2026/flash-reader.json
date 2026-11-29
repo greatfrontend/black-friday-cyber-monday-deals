@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Flash Reader",
+  "url": "https://apps.apple.com/us/app/flash-reader-speed-reading/id402491178",
+  "categories": [
+    "productivity-tools"
+  ],
+  "description": "Read web pages, PDFs, and pasted text one word at a time on iPhone and iPad.",
+  "offer": "50% off Pro Lifetime in the App Store.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

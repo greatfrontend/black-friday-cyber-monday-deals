@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Callout",
+  "url": "https://saycallout.com/pricing/",
+  "categories": [
+    "developer-tools"
+  ],
+  "description": "Dictate and edit requests for Claude Code on macOS.",
+  "offer": "60% off the one-time license with code **BUGOFF60**.",
+  "couponCodes": [
+    "BUGOFF60"
+  ],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

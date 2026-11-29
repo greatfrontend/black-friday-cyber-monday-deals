@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Smart Headshots AI",
+  "url": "https://www.smartheadshots.ai/",
+  "categories": [
+    "design-tools",
+    "general-ai-tools"
+  ],
+  "description": "Create professional headshots from uploaded photos.",
+  "offer": "50% off every one-time headshot pack. Applied at checkout with no code.",
+  "couponCodes": [],
+  "validity": "Limited-time offer",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

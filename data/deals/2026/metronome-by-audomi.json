@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Metronome by Audomi",
+  "url": "https://apps.apple.com/us/app/metronome-by-audomi/id6820653905",
+  "categories": [
+    "miscellaneous"
+  ],
+  "description": "An audio and visual metronome for iPhone, iPad, and Apple Watch.",
+  "offer": "The one-time purchase is discounted in the App Store.",
+  "couponCodes": [],
+  "validity": "Nov 27 to Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

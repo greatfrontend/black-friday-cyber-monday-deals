@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Morphic",
+  "url": "https://morphic.com/pricing",
+  "categories": [
+    "design-tools",
+    "general-ai-tools"
+  ],
+  "description": "Generate and edit visual content with AI models and workflows.",
+  "offer": "30% more monthly credits on Standard, Pro, and Max annual plans.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

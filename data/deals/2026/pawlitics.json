@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Pawlitics",
+  "url": "https://apps.apple.com/us/app/pawlitics-election-simulator/id6821216840",
+  "categories": [
+    "miscellaneous"
+  ],
+  "description": "A cartoon town-management and election simulation game.",
+  "offer": "40% off the one-time Full Game unlock.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

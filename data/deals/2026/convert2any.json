@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Convert2Any",
+  "url": "https://convert2any.app/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Convert images, audio, video, and documents locally on Mac.",
+  "offer": "The lifetime license is $14.99 instead of $24.99 with code **BLACKFRIDAY26**.",
+  "couponCodes": [
+    "BLACKFRIDAY26"
+  ],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

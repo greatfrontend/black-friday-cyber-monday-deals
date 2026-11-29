@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "t0ggles",
+  "url": "https://t0ggles.com/blog/black-friday-sale-2026",
+  "categories": [
+    "productivity-tools"
+  ],
+  "description": "Manage team projects, tasks, documents, and forms on shared boards.",
+  "offer": "50% off the first year for new paid subscriptions, applied automatically at checkout.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

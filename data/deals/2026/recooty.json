@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Recooty",
+  "url": "https://recooty.com/black-friday-offer",
+  "categories": [
+    "business-tools"
+  ],
+  "description": "Track applicants and manage interviews in a recruiting workspace.",
+  "offer": "New customers get 40% off the first 12 months with code **BLACKFRIDAY26**. Cannot be combined with a free trial.",
+  "couponCodes": [
+    "BLACKFRIDAY26"
+  ],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

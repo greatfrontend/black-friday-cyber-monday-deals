@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "3D Sets",
+  "url": "https://3dsets.com/blog/black-friday-2026-more-info/",
+  "categories": [
+    "design-kits"
+  ],
+  "description": "Download printable 3D models of cars, boats, and trucks.",
+  "offer": "Buy two eligible models and get 50% off the second with code **BF2026**.",
+  "couponCodes": [
+    "BF2026"
+  ],
+  "validity": "Ends Nov 29, 2026 at 23:59 UTC",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "WebberZone",
+  "url": "https://webberzone.com/plugins/",
+  "categories": [
+    "developer-tools"
+  ],
+  "description": "WordPress plugins for search, related content, and site engagement.",
+  "offer": "40% off the first year of annual plans with code **BF2026**.",
+  "couponCodes": [
+    "BF2026"
+  ],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

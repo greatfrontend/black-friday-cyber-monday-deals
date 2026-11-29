@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "MonoLisa",
+  "url": "https://www.monolisa.dev/",
+  "categories": [
+    "design-kits"
+  ],
+  "description": "A monospaced font family for coding and technical writing.",
+  "offer": "30% off Code + Text and Creator plans.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026 at 00:00 GMT",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Squishu",
+  "url": "https://apps.apple.com/us/app/squishu-squishy-dumpling-game/id6821216303",
+  "categories": [
+    "miscellaneous"
+  ],
+  "description": "A casual clicker game for iPhone, iPad, and Apple Watch.",
+  "offer": "40% off the one-time Squishu+ unlock.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

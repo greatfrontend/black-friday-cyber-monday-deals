@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Tidy My Mac",
+  "url": "https://www.tidymymac.com/black-friday/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Mac cleanup, app removal, and security tools.",
+  "offer": "A one-Mac lifetime license is $79 instead of the usual $59.99 yearly subscription.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

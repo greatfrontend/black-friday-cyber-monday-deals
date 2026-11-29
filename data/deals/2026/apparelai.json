@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "ApparelAI Studio",
+  "url": "https://www.apparelai.app/",
+  "categories": [
+    "design-tools",
+    "general-ai-tools"
+  ],
+  "description": "Generate fashion catalogue photos from product images.",
+  "offer": "New subscribers get 40% off the first month or 50% off a year compared with twelve monthly payments.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

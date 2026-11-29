@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "JustRead",
+  "url": "https://apps.apple.com/us/app/epub-reader-justread/id6757948605",
+  "categories": [
+    "productivity-tools"
+  ],
+  "description": "Read ebooks, PDFs, and comics or listen to audiobooks on iPhone and iPad.",
+  "offer": "30% off Yearly and Lifetime Premium. Lifetime is $55.99 instead of $79.99 in the US App Store.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Start Page HQ",
+  "url": "https://startpagehq.com/blog/black-friday-cyber-monday-sale",
+  "categories": [
+    "productivity-tools"
+  ],
+  "description": "Customize a browser start page with notes, tasks, calendars, and feeds.",
+  "offer": "50% off every plan. Individual access is $2 monthly, $12 yearly, or $24 lifetime. Subscriptions keep the discounted rate.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

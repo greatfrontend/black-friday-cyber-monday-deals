@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Typeside",
+  "url": "https://www.typeside.app/",
+  "categories": [
+    "productivity-tools"
+  ],
+  "description": "Write, dictate, revise, and translate on macOS.",
+  "offer": "An extra 50% off the early-bird Pro price, including Lifetime.",
+  "couponCodes": [],
+  "validity": "Ends Nov 29, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

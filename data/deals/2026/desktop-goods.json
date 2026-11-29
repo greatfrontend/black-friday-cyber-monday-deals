@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Desktop Goods",
+  "url": "https://desktopgoods.app/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Mac utilities for battery, text, clipboard, and screen sharing.",
+  "offer": "50% off every app, applied at checkout.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

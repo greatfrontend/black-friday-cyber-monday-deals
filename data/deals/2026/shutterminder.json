@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "ShutterMinder",
+  "url": "https://shutterminder.com/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Reminds you to close your webcam shutter after video calls.",
+  "offer": "$4.99 instead of $9.99 for the one-time Mac purchase.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

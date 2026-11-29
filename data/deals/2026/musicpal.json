@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "MusicPal",
+  "url": "https://elevenapril.com/black-friday",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Play audio links and local MP3 files on iPhone.",
+  "offer": "30% off Lifetime Premium with App Store code **BLACKFRIDAY**.",
+  "couponCodes": [
+    "BLACKFRIDAY"
+  ],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Booknetic",
+  "url": "https://www.booknetic.com/",
+  "categories": [
+    "business-tools"
+  ],
+  "description": "Take appointments and manage staff schedules in WordPress.",
+  "offer": "Up to 87% off annual and lifetime plans.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

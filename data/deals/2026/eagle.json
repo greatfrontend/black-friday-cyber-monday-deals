@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Eagle",
+  "url": "https://en.eagle.cool/blog/post/black-friday-2026",
+  "categories": [
+    "design-tools"
+  ],
+  "description": "Collect and organize creative references and design assets on Mac and Windows.",
+  "offer": "30% off a new one-time license or extra seats. Code **BLACK-FRIDAY-2026** is applied automatically.",
+  "couponCodes": [
+    "BLACK-FRIDAY-2026"
+  ],
+  "validity": "Ends Dec 1, 2026 at 15:59 UTC",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

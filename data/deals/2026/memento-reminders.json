@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Memento",
+  "url": "https://www.getmemento.ca/",
+  "categories": [
+    "productivity-tools"
+  ],
+  "description": "Organize reminders on iPhone, iPad, Mac, and Apple Watch.",
+  "offer": "50% off in the Black Friday sale.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

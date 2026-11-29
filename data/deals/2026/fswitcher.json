@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "fswitcher",
+  "url": "https://fswitcher.app/demo",
+  "categories": [
+    "desktop-customization"
+  ],
+  "description": "Switch between apps and windows across multiple Mac displays.",
+  "offer": "60% off ($5.99) with code **BLACKFRIDAY**.",
+  "couponCodes": [
+    "BLACKFRIDAY"
+  ],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

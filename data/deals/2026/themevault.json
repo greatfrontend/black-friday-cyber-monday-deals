@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "ThemeVault",
+  "url": "https://www.themevault.net/pricing",
+  "categories": [
+    "ui-kits-starter-kits"
+  ],
+  "description": "Website templates for WordPress, Elementor, Next.js, and Astro.",
+  "offer": "30% off Pro, lifetime access, and all templates with code **BLACKFRIDAY30**.",
+  "couponCodes": [
+    "BLACKFRIDAY30"
+  ],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

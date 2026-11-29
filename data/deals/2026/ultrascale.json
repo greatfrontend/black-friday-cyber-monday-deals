@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Ultrascale",
+  "url": "https://ultrascale.io/",
+  "categories": [
+    "marketing-seo",
+    "general-ai-tools"
+  ],
+  "description": "Generate and schedule articles, social posts, and short videos.",
+  "offer": "50% off every channel.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026 at 23:59 CET",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

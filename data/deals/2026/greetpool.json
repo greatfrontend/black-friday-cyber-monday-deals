@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "GreetPool",
+  "url": "https://www.greetpool.com/black-friday",
+  "categories": [
+    "business-tools"
+  ],
+  "description": "Create group cards for coworkers, friends, and family.",
+  "offer": "25% off paid single cards and card packs with code **BLACKFRIDAY25**. Subscriptions are excluded.",
+  "couponCodes": [
+    "BLACKFRIDAY25"
+  ],
+  "validity": "Nov 16 to Nov 30, 2026 at 11:59 p.m. PT",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

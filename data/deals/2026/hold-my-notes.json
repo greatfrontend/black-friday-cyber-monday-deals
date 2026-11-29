@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Hold My Notes",
+  "url": "https://holdmynotes.app/",
+  "categories": [
+    "productivity-tools"
+  ],
+  "description": "Keep sticky notes accessible from the edge of your Mac screen.",
+  "offer": "$9.99 instead of $14.99 for the one-time purchase, covering three Macs.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "BabyAnalytic",
+  "url": "https://apps.apple.com/us/app/babyanalytic-baby-tracker/id6824100558",
+  "categories": [
+    "health-and-fitness"
+  ],
+  "description": "Log feedings, diapers, and naps on iPhone and Apple Watch.",
+  "offer": "50% off the one-time Pro Lifetime purchase.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Meta Box",
+  "url": "https://metabox.io/black-friday/",
+  "categories": [
+    "developer-tools"
+  ],
+  "description": "Build custom fields and content types in WordPress.",
+  "offer": "30% off every plan, including lifetime access.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

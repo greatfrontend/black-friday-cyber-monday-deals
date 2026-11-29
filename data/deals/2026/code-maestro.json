@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Code Maestro",
+  "url": "https://www.code-maestro.com/pricing",
+  "categories": [
+    "developer-tools",
+    "marketing-seo"
+  ],
+  "description": "Create playable and interactive ads.",
+  "offer": "Paid plans get a one-time bonus equal to their monthly credit allotment in the first month.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

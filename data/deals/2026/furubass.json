@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "FuruBass",
+  "url": "https://furusamples.com/",
+  "categories": [
+    "design-kits"
+  ],
+  "description": "Sampled bass instruments for the Kontakt player.",
+  "offer": "Individual instruments are available from $89, and the Complete Collection is $129 during the sale.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

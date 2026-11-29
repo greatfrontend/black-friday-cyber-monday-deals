@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Ethereal",
+  "url": "https://ethereal.zone7studios.com/",
+  "categories": [
+    "desktop-customization"
+  ],
+  "description": "Interactive light scenes and a bedside clock for mobile devices.",
+  "offer": "30% off Pro. The discount is applied automatically on Google Play and redeemed through the app's offer on iPhone or iPad.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

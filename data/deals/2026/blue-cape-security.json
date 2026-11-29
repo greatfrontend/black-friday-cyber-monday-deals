@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Blue Cape Security",
+  "url": "https://bluecapesecurity.com/dfir-professional-path/",
+  "categories": [
+    "developer-courses"
+  ],
+  "description": "Training in digital forensics and incident response.",
+  "offer": "The HERO bundle is $1,497 through Nov 30, then $2,197. The price includes November releases.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Lidwork",
+  "url": "https://lidwork.com/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Keep a Mac awake while its lid is closed.",
+  "offer": "Free on the Mac App Store during the sale.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

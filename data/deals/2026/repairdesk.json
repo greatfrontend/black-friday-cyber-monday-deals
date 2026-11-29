@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "RepairDesk",
+  "url": "https://www.repairdesk.co/repairdesk-black-friday-offer-2026/",
+  "categories": [
+    "business-tools"
+  ],
+  "description": "Manage repair tickets, inventory, and point-of-sale transactions.",
+  "offer": "50% off for eligible trial and new accounts.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

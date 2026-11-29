@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Flit",
+  "url": "https://flit.fyi/pricing",
+  "categories": [
+    "productivity-tools"
+  ],
+  "description": "Dictate into Mac apps with on-device speech recognition.",
+  "offer": "The one-Mac license is $15 instead of $39 and includes one year of updates.",
+  "couponCodes": [],
+  "validity": "Ends Dec 5, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

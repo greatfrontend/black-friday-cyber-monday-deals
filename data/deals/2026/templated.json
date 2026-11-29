@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Templated",
+  "url": "https://templated.io/",
+  "categories": [
+    "design-tools",
+    "developer-tools"
+  ],
+  "description": "Generate images and PDFs from templates with an API.",
+  "offer": "20% off with code **BLACKFRIDAY2026**.",
+  "couponCodes": [
+    "BLACKFRIDAY2026"
+  ],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

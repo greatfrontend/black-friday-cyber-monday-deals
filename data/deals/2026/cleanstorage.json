@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "CleanStorage",
+  "url": "https://apps.apple.com/us/app/cleanstorage-swipe-clean/id6823254083",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Review large files and clear storage on iPhone.",
+  "offer": "37% off the one-time Pro purchase.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

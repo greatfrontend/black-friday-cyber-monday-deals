@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "iMeshh",
+  "url": "https://imeshh.com/",
+  "categories": [
+    "design-kits",
+    "business-tools"
+  ],
+  "description": "3D asset library with project management, client review, and invoicing for visualization teams.",
+  "offer": "40% off the first year. Lite is £19.20 per month instead of £32, and Pro is £32.40 instead of £54.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

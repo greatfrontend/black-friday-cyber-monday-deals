@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "OpenStays",
+  "url": "https://openstays.org/pricing/",
+  "categories": [
+    "business-tools"
+  ],
+  "description": "Manage booking pages and reservations for small lodging businesses.",
+  "offer": "Up to 81% off eligible Vacation Rental, Small, and Medium annual plans. GST is additional.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

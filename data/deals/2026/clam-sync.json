@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Clam Sync",
+  "url": "https://clamsync.com/pricing",
+  "categories": [
+    "design-tools"
+  ],
+  "description": "Sync video clips and sound across common editing apps.",
+  "offer": "25% off the one-time license with code **BLACKFRIDAY25**, applied at checkout.",
+  "couponCodes": [
+    "BLACKFRIDAY25"
+  ],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

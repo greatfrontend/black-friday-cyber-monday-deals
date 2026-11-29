@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "3D Scan Store",
+  "url": "https://www.3dscanstore.com/",
+  "categories": [
+    "design-kits"
+  ],
+  "description": "Download 3D scans of people, objects, and textures.",
+  "offer": "60% off store assets and 25% off commercial licenses.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

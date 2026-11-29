@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "SnapPulse",
+  "url": "https://apps.apple.com/us/app/snappulse/id6761640094",
+  "categories": [
+    "screen-capture"
+  ],
+  "description": "Search screenshots on Mac by extracted text, links, and summaries.",
+  "offer": "80% off in the App Store.",
+  "couponCodes": [],
+  "validity": "Nov 27 to Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Subscout",
+  "url": "https://apps.apple.com/us/app/subscout-subscription-tracker/id6818196607",
+  "categories": [
+    "finance-tools"
+  ],
+  "description": "Track subscriptions and upcoming payments on Apple devices.",
+  "offer": "40% off the one-time Unlimited purchase.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

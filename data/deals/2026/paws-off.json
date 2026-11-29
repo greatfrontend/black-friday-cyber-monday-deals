@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Paws Off",
+  "url": "https://www.trypawsoff.app/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Pause keyboard input to clean the keys on Mac or Windows.",
+  "offer": "The one-time purchase is $3.99 instead of $5.99.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

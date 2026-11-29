@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "GitHub Copilot",
+  "url": "https://github.com/features/copilot/plans",
+  "categories": [
+    "ai-powered-tools-for-developers"
+  ],
+  "description": "AI coding assistant for code completion, chat, and repository work.",
+  "offer": "30% off Copilot Fusion model usage for paid Copilot accounts.",
+  "couponCodes": [],
+  "validity": "Ends Dec 31, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

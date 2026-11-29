@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Slime Green Beats",
+  "url": "https://slimegreenbeats.com/collections/vst-plugins",
+  "categories": [
+    "design-kits"
+  ],
+  "description": "Music-production plug-ins, kits, and guides.",
+  "offer": "50% off plug-ins, kits, and ebooks. The discount is applied in the cart.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

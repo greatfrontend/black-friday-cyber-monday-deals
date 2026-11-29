@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Boutique Tones",
+  "url": "https://boutiquetones.com/collections/all",
+  "categories": [
+    "design-kits"
+  ],
+  "description": "Guitar and bass tones, presets, and plug-ins for recording.",
+  "offer": "50% off everything in the store.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026 at 11:59 p.m. CET",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

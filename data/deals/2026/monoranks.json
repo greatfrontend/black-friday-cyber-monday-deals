@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "MonoRanks",
+  "url": "https://monoranks.com/pricing/",
+  "categories": [
+    "marketing-seo"
+  ],
+  "description": "Audit website SEO and check readiness for AI search.",
+  "offer": "30% off plans with code **BFCM2026**.",
+  "couponCodes": [
+    "BFCM2026"
+  ],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

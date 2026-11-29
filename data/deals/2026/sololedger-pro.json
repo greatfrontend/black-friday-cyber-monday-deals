@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "SoloLedger Pro",
+  "url": "https://jumpertheme.gumroad.com/l/sololedger-pro",
+  "categories": [
+    "finance-tools"
+  ],
+  "description": "Offline finance and invoicing tools for freelancers.",
+  "offer": "$1.60 with code **FIRST10** for the first ten purchasers, or $2.40 with code **SOLO40**.",
+  "couponCodes": [
+    "FIRST10",
+    "SOLO40"
+  ],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

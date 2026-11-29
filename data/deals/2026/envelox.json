@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Envelox",
+  "url": "https://apps.apple.com/us/app/envelox-mail/id6826568873",
+  "categories": [
+    "productivity-tools",
+    "utilities"
+  ],
+  "description": "Private email client with OpenPGP tools on iPhone and iPad.",
+  "offer": "60% off the Full Unlock in the App Store.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

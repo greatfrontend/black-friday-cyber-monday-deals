@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Transom",
+  "url": "https://transommac.com/pricing",
+  "categories": [
+    "desktop-customization"
+  ],
+  "description": "Arrange and restore window layouts on Mac.",
+  "offer": "The one-Mac license is $9 instead of $19. The three-Mac Household license is $14 instead of $29.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

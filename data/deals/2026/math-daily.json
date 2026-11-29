@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Math Daily",
+  "url": "https://apps.apple.com/us/app/math-daily-mental-math-games/id6817184750",
+  "categories": [
+    "miscellaneous"
+  ],
+  "description": "Practice mental arithmetic on iPhone, iPad, and Apple Watch.",
+  "offer": "50% off the first year of Pro in the App Store.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Gaurav Tiwari Plugins and Themes",
+  "url": "https://gauravtiwari.org/black-friday/",
+  "categories": [
+    "developer-tools"
+  ],
+  "description": "WordPress plugins and themes for stores, forms, support, and publishing.",
+  "offer": "Up to 75% off selected products. Use code **BLACKFRIDAY** for 40% off eligible plugins. Stackless is $39 per year or $99 lifetime with no code.",
+  "couponCodes": [
+    "BLACKFRIDAY"
+  ],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

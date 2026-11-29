@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Storydoc",
+  "url": "https://www.storydoc.com/cyber-monday-2026",
+  "categories": [
+    "design-tools",
+    "business-tools"
+  ],
+  "description": "Create interactive presentations and business documents.",
+  "offer": "Up to 60% off the first year of eligible annual subscriptions or 20% off the first month on monthly plans. Eligible additional seats also qualify.",
+  "couponCodes": [],
+  "validity": "Nov 23 to Nov 30, 2026 at 10:00 p.m. PT",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

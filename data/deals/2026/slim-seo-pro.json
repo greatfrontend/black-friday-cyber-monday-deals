@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Slim SEO Pro",
+  "url": "https://wpslimseo.com/black-friday/",
+  "categories": [
+    "marketing-seo",
+    "developer-tools"
+  ],
+  "description": "Improve WordPress indexing, internal links, and structured search results.",
+  "offer": "40% off yearly plans, with a lifetime option available.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

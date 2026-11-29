@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "AQUENA",
+  "url": "https://aquena.net/",
+  "categories": [
+    "desktop-customization"
+  ],
+  "description": "Simulated aquariums with live lighting and moving fish.",
+  "offer": "20% off every tank.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "CD.Training",
+  "url": "https://courses.cd.training/",
+  "categories": [
+    "developer-courses"
+  ],
+  "description": "Learn continuous delivery, test-driven development, and software design.",
+  "offer": "30% off individual courses with code **BFCM2026**. Includes lifetime access.",
+  "couponCodes": [
+    "BFCM2026"
+  ],
+  "validity": "Nov 10 to Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

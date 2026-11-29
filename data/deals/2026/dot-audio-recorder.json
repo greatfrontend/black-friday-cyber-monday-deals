@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "DOT Audio Recorder",
+  "url": "https://plastic.audio/dot/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Record system audio on Mac and save clips as separate files.",
+  "offer": "$49 for the Mac app during the Black Friday sale.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

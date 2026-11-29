@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "SEODog",
+  "url": "https://seodog.app/",
+  "categories": [
+    "marketing-seo"
+  ],
+  "description": "Audit technical SEO, search performance, and AI visibility in a Mac app.",
+  "offer": "The Standard license is $99 and Lifetime is $199 during the launch offer.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

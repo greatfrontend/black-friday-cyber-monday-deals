@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "TeaGo",
+  "url": "https://teago.artsvit.com/",
+  "categories": [
+    "developer-tools"
+  ],
+  "description": "Work with self-hosted Gitea and Forgejo repositories from a mobile device.",
+  "offer": "About 20% off Lifetime on the Apple App Store. Local prices vary.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026 PT or after 500 redemptions",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

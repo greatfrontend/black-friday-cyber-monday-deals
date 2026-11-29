@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Tiny Mighty",
+  "url": "https://tinymighty.app/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Compress video files on iPhone and iPad.",
+  "offer": "The lifetime unlock is $4.99 instead of $9.99.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

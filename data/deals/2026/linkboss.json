@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "LinkBoss",
+  "url": "https://linkboss.io/linkboss-black-friday-deal/",
+  "categories": [
+    "marketing-seo"
+  ],
+  "description": "Find and manage internal links on websites.",
+  "offer": "30% off monthly and yearly plans.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

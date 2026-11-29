@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Shottr",
+  "url": "https://shottr.cc/purchase.html",
+  "categories": [
+    "screen-capture"
+  ],
+  "description": "Capture, annotate, and measure screenshots on macOS.",
+  "offer": "The Basic tier is reduced to $9.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

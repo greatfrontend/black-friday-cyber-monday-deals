@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Timeline",
+  "url": "https://timeline.place/pricing",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Track and browse your location history on iPhone.",
+  "offer": "50% off the first year of Timeline Pro ($14.99 instead of $29.99).",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

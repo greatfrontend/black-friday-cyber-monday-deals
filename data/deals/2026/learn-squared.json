@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Learn Squared",
+  "url": "https://www.learnsquared.com/",
+  "categories": [
+    "design-courses"
+  ],
+  "description": "Online courses for digital artists covering concept art, 3D, and visual effects.",
+  "offer": "Up to 50% off courses, bundles, and sessions.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

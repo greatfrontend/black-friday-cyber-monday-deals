@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "GIFBarn",
+  "url": "https://gifbarn.com/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Organize and share GIFs on Mac, iPhone, and iPad.",
+  "offer": "50% off the one-time Pro purchase.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

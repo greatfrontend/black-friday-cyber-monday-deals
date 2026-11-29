@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Master Addons",
+  "url": "https://master-addons.com/wordpress-plugins-black-friday/",
+  "categories": [
+    "developer-tools"
+  ],
+  "description": "Add widgets and extensions to the Elementor WordPress page builder.",
+  "offer": "50% off yearly and lifetime plans with code **BFCM50**.",
+  "couponCodes": [
+    "BFCM50"
+  ],
+  "validity": "Nov 12 to Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

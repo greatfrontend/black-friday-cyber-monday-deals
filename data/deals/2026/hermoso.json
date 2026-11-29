@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Hermoso",
+  "url": "https://hermoso.ai/black-friday/",
+  "categories": [
+    "marketing-seo",
+    "general-ai-tools"
+  ],
+  "description": "Create and publish social media posts.",
+  "offer": "The first month of the $29 plan is free with 300 credits. A card is required.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

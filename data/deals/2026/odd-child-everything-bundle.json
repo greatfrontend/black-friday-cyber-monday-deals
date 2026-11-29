@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "The Odd Child Everything Bundle",
+  "url": "https://theoddchild.com/product/everything-bundle/",
+  "categories": [
+    "general-ai-tools"
+  ],
+  "description": "A collection of 41 AI prompt packs and workflow toolkits.",
+  "offer": "C$69 instead of C$330.80 for the products bought separately.",
+  "couponCodes": [],
+  "validity": "Nov 27 to Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

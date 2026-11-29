@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Photok",
+  "url": "https://photok.app/blog/black-friday-2026/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Keep photos and videos in an encrypted vault.",
+  "offer": "50% off the one-time Photok Pro purchase.",
+  "couponCodes": [],
+  "validity": "Nov 27 to Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

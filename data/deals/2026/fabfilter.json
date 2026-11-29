@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "FabFilter",
+  "url": "https://www.fabfilter.com/",
+  "categories": [
+    "design-tools"
+  ],
+  "description": "Audio equalizers, compressors, and other plug-ins for music production.",
+  "offer": "25% off all plug-ins and bundles, including offers shown in your account.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

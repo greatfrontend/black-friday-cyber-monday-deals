@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Autobase",
+  "url": "https://autobase.tech/black-friday",
+  "categories": [
+    "developer-infrastructure"
+  ],
+  "description": "Deploy and manage PostgreSQL clusters with optional DBA support.",
+  "offer": "50% off the first year of Standard annual billing ($1,536 instead of $3,072). Covers up to five clusters.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026 at 23:59 UTC",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

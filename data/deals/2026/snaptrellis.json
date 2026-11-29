@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "SnapTrellis",
+  "url": "https://snaptrellis.com/",
+  "categories": [
+    "design-tools"
+  ],
+  "description": "Merge and organize screenshots and other images.",
+  "offer": "$9.99 instead of $19.99 for the one-time US unlock.",
+  "couponCodes": [],
+  "validity": "Nov 27 to Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

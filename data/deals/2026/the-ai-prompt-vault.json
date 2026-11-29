@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "The AI Prompt Vault",
+  "url": "https://necha08.gumroad.com/l/vault-complete",
+  "categories": [
+    "general-ai-tools"
+  ],
+  "description": "Collection of AI prompts and PDF reference guides.",
+  "offer": "40% off the complete collection with code **BLACKFRIDAY40** ($29.40 instead of $49).",
+  "couponCodes": [
+    "BLACKFRIDAY40"
+  ],
+  "validity": "Ends Dec 1, 2026 at 05:00 UTC",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

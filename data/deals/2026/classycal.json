@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Classycal",
+  "url": "https://classycal.app/",
+  "categories": [
+    "productivity-tools"
+  ],
+  "description": "Combine calendars, reminders, and event planning on iPhone and iPad.",
+  "offer": "50% off Plus. The lifetime option is $10 instead of $20.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

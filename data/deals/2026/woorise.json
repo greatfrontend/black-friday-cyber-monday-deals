@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Woorise",
+  "url": "https://woorise.com/black-friday",
+  "categories": [
+    "marketing-seo"
+  ],
+  "description": "Build forms, quizzes, surveys, and giveaways for lead generation.",
+  "offer": "50% off plans with code **BLACKFRIDAY**.",
+  "couponCodes": [
+    "BLACKFRIDAY"
+  ],
+  "validity": "Nov 23 to Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

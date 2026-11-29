@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Folge",
+  "url": "https://folge.me/",
+  "categories": [
+    "productivity-tools",
+    "screen-capture"
+  ],
+  "description": "Turn screenshots into step-by-step guides and export them to common document formats.",
+  "offer": "25% off with code **BLACKFRIDAY25**.",
+  "couponCodes": [
+    "BLACKFRIDAY25"
+  ],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

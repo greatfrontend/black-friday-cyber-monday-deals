@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Milo Subscriptions",
+  "url": "https://milosubscriptions.com/black-friday",
+  "categories": [
+    "business-tools",
+    "developer-tools"
+  ],
+  "description": "Manage subscriptions and recurring payments on WordPress sites.",
+  "offer": "$99 once for lifetime access to current and future add-ons, including updates on unlimited sites.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

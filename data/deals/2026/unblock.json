@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Unblock",
+  "url": "https://unblockwp.com/pricing/",
+  "categories": [
+    "developer-tools"
+  ],
+  "description": "Build and customize WordPress sites with extra blocks and editor controls.",
+  "offer": "30% off every plan, including lifetime licenses.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

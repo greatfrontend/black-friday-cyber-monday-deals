@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Cisco U.",
+  "url": "https://www.cisco.com/site/us/en/learn/training-certifications/learning-deals.html",
+  "categories": [
+    "developer-courses"
+  ],
+  "description": "Technical learning paths and certifications for networking and infrastructure.",
+  "offer": "40% off Cisco U. Essentials. Selected Cyber Monday offers are 40% off Nov 30 from 8 a.m. to noon PT, including Cisco Modeling Labs.",
+  "couponCodes": [],
+  "validity": "Nov 23 to Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

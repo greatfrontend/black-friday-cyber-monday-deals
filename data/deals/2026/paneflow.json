@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "PaneFlow",
+  "url": "https://paneflow.com/blog/black-friday-sale-2026",
+  "categories": [
+    "design-tools"
+  ],
+  "description": "Create animated slideshows and presentations with motion and 3D mockups.",
+  "offer": "50% off every monthly, annual, and lifetime plan for individuals and teams. Applied automatically.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

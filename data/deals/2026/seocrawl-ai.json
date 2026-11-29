@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "SEOcrawl AI",
+  "url": "https://seocrawl.ai/blog/black-friday-2026-prompt-tracking",
+  "categories": [
+    "marketing-seo"
+  ],
+  "description": "Track how often AI search platforms mention your brand and competitors.",
+  "offer": "50% off the first year of annual plans with code **BLACKFRIDAY2026**.",
+  "couponCodes": [
+    "BLACKFRIDAY2026"
+  ],
+  "validity": "Ends Nov 30, 2026 at 23:59 CET",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

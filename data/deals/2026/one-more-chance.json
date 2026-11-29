@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "One More Chance",
+  "url": "https://apps.apple.com/us/app/one-more-chance-block-puzzle/id6820129103",
+  "categories": [
+    "miscellaneous"
+  ],
+  "description": "A block puzzle game for mobile devices.",
+  "offer": "40% off Premium in the App Store.",
+  "couponCodes": [],
+  "validity": "Nov 23 to Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

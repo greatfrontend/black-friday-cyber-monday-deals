@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Appit Studio Mac Bundle",
+  "url": "https://appitstudio.com/",
+  "categories": [
+    "desktop-customization"
+  ],
+  "description": "A one-time bundle of DockFlow, ExtraDock, and ExtraBar for macOS.",
+  "offer": "50% off the bundle. Includes permanent Mac licenses, a year of updates, and Shiori Pro lifetime.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Le VPN",
+  "url": "https://www.le-vpn.com/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Personal VPN with servers in multiple locations.",
+  "offer": "$79.99 for three years, equivalent to $2.22 per month.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

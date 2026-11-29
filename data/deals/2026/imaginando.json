@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Imaginando",
+  "url": "https://www.imaginando.pt/",
+  "categories": [
+    "design-tools"
+  ],
+  "description": "Synthesizers, effects, and visual tools for music and video production.",
+  "offer": "Up to 50% off selected products.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

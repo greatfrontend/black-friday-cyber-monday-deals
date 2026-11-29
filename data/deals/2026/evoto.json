@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Evoto",
+  "url": "https://blog.evoto.ai/evoto-black-friday-2026/",
+  "categories": [
+    "design-tools",
+    "general-ai-tools"
+  ],
+  "description": "Retouch portraits and edit photos on desktop and iPad.",
+  "offer": "Up to 35% off eligible purchases with code **2026BFCM**, plus a bonus pack.",
+  "couponCodes": [
+    "2026BFCM"
+  ],
+  "validity": "Nov 23 to Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

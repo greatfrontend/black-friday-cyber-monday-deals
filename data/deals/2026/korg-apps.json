@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "KORG apps and software",
+  "url": "https://www.korg.com/us/news/2026/1112/",
+  "categories": [
+    "design-tools"
+  ],
+  "description": "Virtual instruments, synthesizers, and music-production apps.",
+  "offer": "Up to 50% off selected music apps and software.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

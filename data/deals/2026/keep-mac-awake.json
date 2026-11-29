@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Keep Mac Awake",
+  "url": "https://keepmacawake.com/blog/black-friday-2026",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Keep your Mac awake from the menu bar.",
+  "offer": "50% off with code **BF50** on the Buy page opened from the app.",
+  "couponCodes": [
+    "BF50"
+  ],
+  "validity": "Nov 24 to Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

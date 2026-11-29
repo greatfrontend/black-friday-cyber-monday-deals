@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "SelfOS",
+  "url": "https://selfosapp.com/",
+  "categories": [
+    "health-and-fitness"
+  ],
+  "description": "Track self-care routines and habits on iPhone and Android.",
+  "offer": "30% off Lifetime, or 50% off the first year with code **BLACKFRIDAY2026**.",
+  "couponCodes": [
+    "BLACKFRIDAY2026"
+  ],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Chaos V-Ray",
+  "url": "https://www.chaos.com/",
+  "categories": [
+    "design-tools"
+  ],
+  "description": "Photorealistic 3D rendering for architecture and design.",
+  "offer": "20% off Chaos products, including V-Ray.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

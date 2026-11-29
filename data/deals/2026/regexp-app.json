@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "RegExp",
+  "url": "https://loshadki.app/regexp/",
+  "categories": [
+    "developer-tools"
+  ],
+  "description": "Test regular expressions with different engines on Mac, iPhone, and iPad.",
+  "offer": "60% off with code **BLACKFRIDAY26** in the vendor store. The App Store price is already discounted.",
+  "couponCodes": [
+    "BLACKFRIDAY26"
+  ],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

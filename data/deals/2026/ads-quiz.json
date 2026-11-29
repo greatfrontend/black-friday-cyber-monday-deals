@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Ads Quiz",
+  "url": "https://adsquiz.io/en/",
+  "categories": [
+    "marketing-seo"
+  ],
+  "description": "Build quizzes and forms to capture and qualify leads.",
+  "offer": "40% off any yearly plan.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

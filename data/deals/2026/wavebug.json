@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Wavebug",
+  "url": "https://wavebug.app/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Monitor Wi-Fi signal, speed, and ping from the Mac menu bar.",
+  "offer": "30% off with code **WAVEBUG_BLACKFRIDAY**, applied at checkout.",
+  "couponCodes": [
+    "WAVEBUG_BLACKFRIDAY"
+  ],
+  "validity": "Ends Nov 29, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

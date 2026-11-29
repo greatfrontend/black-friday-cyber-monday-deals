@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Zylyn",
+  "url": "https://zylyn.co/black-friday",
+  "categories": [
+    "developer-tools"
+  ],
+  "description": "Scan websites for accessibility issues and track fixes.",
+  "offer": "90% off the first year of eligible plans.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}

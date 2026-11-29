@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Evinco",
+  "url": "https://www.evinco-software.com/eng/",
+  "categories": [
+    "business-tools"
+  ],
+  "description": "Business software for invoicing, inventory, photo processing, and email.",
+  "offer": "30% off software licenses during the sale.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026 at 11:59 p.m. ET",
+  "latest": null,
+  "addedAt": "2026-11-29T17:00:43+08:00"
+}
