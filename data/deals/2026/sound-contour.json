@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Sound Contour",
+  "url": "https://novafieldstudio.com/soundcontour/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "System-wide Mac audio equalizer with per-app sound controls.",
+  "offer": "20% off the one-time unlock in the Mac App Store: $7.99 USD (was $9.99). No code needed.",
+  "couponCodes": [],
+  "validity": "Nov 27 to Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T08:58:55+08:00"
+}

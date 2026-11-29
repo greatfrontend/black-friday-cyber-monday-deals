@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "FlowDraw",
+  "url": "https://flowdraw.com/black-friday",
+  "categories": [
+    "design-tools",
+    "productivity-tools"
+  ],
+  "description": "Create and share flowcharts, mind maps, and other diagrams.",
+  "offer": "Up to 80% off lifetime plans. The entry plan starts at $19 (was $99) for the first 10 buyers; discounts drop as each stage fills.",
+  "couponCodes": [],
+  "validity": "Ends Dec 8, 2026 at 08:00 UTC",
+  "latest": null,
+  "addedAt": "2026-11-29T08:58:55+08:00"
+}

@@ -1,16 +1,16 @@
 {
   "$schema": "../../product.schema.json",
   "name": "RewriteBar",
-  "url": "https://rewritebar.com",
+  "url": "https://rewritebar.com/black-friday",
   "categories": [
     "general-ai-tools"
   ],
   "description": "Rewrite, translate, and summarize text across macOS apps.",
-  "offer": "50% off with code **BF2026**: Standard lifetime license $29 → $14.50",
+  "offer": "50% off licenses, extra devices, and Gateway with code **BF2026**, applied at checkout. Standard is $14.50 (was $29), and Pro is $29.50 (was $59) with one year of Gateway included.",
   "couponCodes": [
     "BF2026"
   ],
-  "validity": "Nov 2 to Dec 3, 2026",
+  "validity": "Ends Dec 3, 2026 at 11:59 p.m. UTC",
   "latest": true,
   "addedAt": "2026-11-27T17:41:40+08:00"
 }

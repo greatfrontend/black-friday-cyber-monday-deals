@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Mash Fleet",
+  "url": "https://mashfleet.com/black-friday",
+  "categories": [
+    "social-media-tools"
+  ],
+  "description": "Five tools for social scheduling, bookmarks, and analytics on X and LinkedIn.",
+  "offer": "Lifetime access to all five tools from $299 once (normally $645/year separately). The price rises every five buyers, up to $449.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T08:58:55+08:00"
+}

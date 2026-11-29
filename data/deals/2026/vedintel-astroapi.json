@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "VedIntel™ AstroAPI",
+  "url": "https://vedintelastroapi.com/pricing",
+  "categories": [
+    "developer-tools"
+  ],
+  "description": "API for Vedic astrology calculations and calendar data.",
+  "offer": "40% off the first year of Developer, Starter, or Pro annual plans with code **BLACKFRIDAY40**. Developer is ₹4,794 (was ₹7,990) in India.",
+  "couponCodes": [
+    "BLACKFRIDAY40"
+  ],
+  "validity": "Ends Dec 2, 2026 at 11:59 p.m. IST (UTC+5:30)",
+  "latest": null,
+  "addedAt": "2026-11-29T08:58:55+08:00"
+}
