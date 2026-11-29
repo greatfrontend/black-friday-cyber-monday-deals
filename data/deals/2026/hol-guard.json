@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "HOL Guard",
+  "url": "https://hol.org/guard",
+  "categories": [
+    "ai-powered-tools-for-developers",
+    "developer-tools"
+  ],
+  "description": "Local firewall for supported AI agents. It checks tool actions before they run and can block destructive deletes, malicious package installs, and credential leaks. Free to start.",
+  "offer": "30% off with code **PROTECT-YOUR-AGENT**",
+  "couponCodes": [
+    "PROTECT-YOUR-AGENT"
+  ],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T07:25:50+08:00"
+}
