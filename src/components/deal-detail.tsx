@@ -30,6 +30,7 @@ export function DealDetail({
   return (
     <Dialog
       open={deal !== null || status !== undefined}
+      focusTitleOnOpen
       onOpenChange={(open) => {
         if (!open) onClose();
       }}

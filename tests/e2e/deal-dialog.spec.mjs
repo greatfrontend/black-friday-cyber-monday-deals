@@ -101,6 +101,22 @@ test('dismisses a shared deal link to its category in a fresh tab', async ({ con
   await expect(sharedPage.getByRole('dialog')).toHaveCount(0);
 });
 
+test('focuses the deal title before showing the close tooltip on Tab', async ({ page }) => {
+  await page.goto(`${categoryUrl}&deal=appsecd&year=2026#deals`);
+
+  const dialog = page.getByRole('dialog', { name: 'AppSecD' });
+  const title = dialog.getByRole('heading', { name: 'AppSecD' });
+  const closeButton = dialog.getByRole('button', { name: 'Close dialog' });
+  const closeTooltip = page.getByText('Close dialog', { exact: true });
+
+  await expect(title).toBeFocused();
+  await expect(closeTooltip).toBeHidden();
+
+  await page.keyboard.press('Tab');
+  await expect(closeButton).toBeFocused();
+  await expect(closeTooltip).toBeVisible();
+});
+
 test.describe('on a mobile viewport', () => {
   test.use({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
 

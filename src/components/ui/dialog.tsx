@@ -1,6 +1,6 @@
 import { Dialog as DialogPrimitive } from '@base-ui/react/dialog';
 import { X } from 'lucide-react';
-import type { ReactNode } from 'react';
+import { useRef, type ReactNode } from 'react';
 import { cn } from '../../lib/utils';
 import { ScrollArea } from './scroll-area';
 import { Tooltip } from './tooltip';
@@ -17,6 +17,7 @@ interface DialogProps {
   footer?: ReactNode;
   className?: string;
   variant?: 'dialog' | 'drawer';
+  focusTitleOnOpen?: boolean;
 }
 
 export function Dialog({
@@ -31,7 +32,10 @@ export function Dialog({
   footer,
   className,
   variant = 'dialog',
+  focusTitleOnOpen = false,
 }: DialogProps) {
+  const titleRef = useRef<HTMLHeadingElement>(null);
+
   return (
     <DialogPrimitive.Root
       open={open}
@@ -47,6 +51,7 @@ export function Dialog({
         />
         <DialogPrimitive.Popup
           id={variant === 'drawer' ? 'deal-filters' : undefined}
+          initialFocus={focusTitleOnOpen ? titleRef : undefined}
           className={cn(
             'fixed z-50 flex flex-col overflow-hidden bg-surface shadow-2xl motion-reduce:transition-none',
             variant === 'drawer'
@@ -67,17 +72,6 @@ export function Dialog({
             className,
           )}
         >
-          <Tooltip label="Close dialog" side="bottom">
-            <DialogPrimitive.Close
-              aria-label="Close dialog"
-              className={cn(
-                'absolute top-4 right-4 z-10 grid size-9 cursor-pointer pointer-coarse:size-11 place-items-center rounded-full',
-                'text-muted-foreground hover:bg-muted hover:text-foreground',
-              )}
-            >
-              <X className="size-5" aria-hidden="true" />
-            </DialogPrimitive.Close>
-          </Tooltip>
           <div
             className={cn('shrink-0 px-6 pt-6', variant === 'drawer' ? 'pb-5' : 'sm:px-7 sm:pt-7')}
           >
@@ -85,6 +79,8 @@ export function Dialog({
               {icon}
               <div className="min-w-0">
                 <DialogPrimitive.Title
+                  ref={titleRef}
+                  tabIndex={focusTitleOnOpen ? -1 : undefined}
                   className={cn(
                     'leading-snug font-semibold tracking-tight wrap-break-word',
                     icon ? 'text-lg' : 'text-xl',
@@ -103,6 +99,17 @@ export function Dialog({
               </DialogPrimitive.Description>
             )}
           </div>
+          <Tooltip label="Close dialog" side="bottom">
+            <DialogPrimitive.Close
+              aria-label="Close dialog"
+              className={cn(
+                'absolute top-4 right-4 z-10 grid size-9 cursor-pointer pointer-coarse:size-11 place-items-center rounded-full',
+                'text-muted-foreground hover:bg-muted hover:text-foreground',
+              )}
+            >
+              <X className="size-5" aria-hidden="true" />
+            </DialogPrimitive.Close>
+          </Tooltip>
           <ScrollArea
             className="min-h-0 flex-1"
             contentClassName={variant === 'drawer' ? 'px-6 pb-6' : 'px-6 pb-6 sm:px-7 sm:pb-7'}
