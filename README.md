@@ -103,11 +103,11 @@ Get a **homepage hero slot**, a **pinned deal** with a Sponsored badge, and a me
 
 | **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
 | :- | :- | :- | :- | :- |
+| [ProWebLook](https://proweblook.com/pricing) | Developer verification and data API suite covering WhatsApp Number Checker, Phone Validator, Email Verifier, Caller ID, 62-DNSBL Blacklist Checker, Sub-10ms Edge IP Geolocation, Social Scrapers, and a 19-tool Remote MCP Server. One-time credits never expire. | **30% off** all never-expiring one-time credit packs and recurring subscriptions with code **BFCM2026** (stacks with 20% Annual discount for up to **44% off**). WhatsApp 500 $9.99 → $6.99, Email 10K $29 → $20.30, Phone 10K $15 → $10.50, Unlimited Edge GeoIP $4.99 → $3.49/mo. | Nov 29 – Dec 16, 2026 (UTC) |  |
 | [BucketMate](https://bucketmate.app/pricing?ref=greatfrontend) | A Finder-style S3-compatible manager for macOS. | **BF2026** - 40% off lifetime licenses | Nov 2 to Dec 1, 2026 | ✅ |
 | [GitKraken](https://www.gitkraken.com/pricing) | Devtools that simplify & supercharge Git | **BLACKFRIDAY2026** - 60% off the first year | - | ✅ |
 | [LocalCan](https://www.localcan.com/) | Develop apps with Public URLs and .local domains | 50% off the first year of Solo or Pro with **BF50**, or Lifetime for $69 (was $99) with **LIFETIME69** | Ends Dec 1 | ✅ |
 | [Proxyman](https://proxyman.com/) | Best-in-class native macOS app to capture, decrypt, and mock your HTTP(s) requests/ responses with powerful debugging tools | 30% off all plans with code **BF2026** | Nov 19 to Dec 3, 2026 | ✅ |
-| [RunJS](https://runjs.app/) | The JavaScript playground for your desktop | **BLACKFRIDAY2026** - 30% off | Ends about Dec 2 | ✅ |
 
 <!-- category-link -->
 [View all Developer tools deals](https://ctrlfriday.com/?category=developer-tools&year=2026#deals)
@@ -129,11 +129,11 @@ Get a **homepage hero slot**, a **pinned deal** with a Sponsored badge, and a me
 
 | **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
 | :- | :- | :- | :- | :- |
+| [ProWebLook](https://proweblook.com/pricing) | Developer verification and data API suite covering WhatsApp Number Checker, Phone Validator, Email Verifier, Caller ID, 62-DNSBL Blacklist Checker, Sub-10ms Edge IP Geolocation, Social Scrapers, and a 19-tool Remote MCP Server. One-time credits never expire. | **30% off** all never-expiring one-time credit packs and recurring subscriptions with code **BFCM2026** (stacks with 20% Annual discount for up to **44% off**). WhatsApp 500 $9.99 → $6.99, Email 10K $29 → $20.30, Phone 10K $15 → $10.50, Unlimited Edge GeoIP $4.99 → $3.49/mo. | Nov 29 – Dec 16, 2026 (UTC) |  |
 | [BoltAI](https://boltai.com) | Switch between top AI services and local models. All from a single native app on your Mac | About 40% off one-time licenses with code **BFCM2026**. Pro $99 to $59, Pro+ $199 to $119, and Lifetime $399 to $239 | Ends Dec 1 | ✅ |
 | [GoStudio.ai](https://www.gostudio.ai/?ref=greatfrontend) | Create custom, studio-quality AI headshots and branded portraits in minutes—perfect for founders, creators, and professionals who want high-credibility visuals without photoshoots | 30% off | Ends Dec 1 | ✅ |
 | [inReels.ai](https://www.inreels.ai) | Create stunning videos in seconds using AI. Turn text, PDFs, or images into videos. Repurpose content for YouTube, TikTok, Reels, and more | **BLACKFRIDAY2026** - 50% off yearly plans | Ends about Dec 1 | ✅ |
 | [SharpAPI](https://sharpapi.com/en/pricing) | AI workflow automation API for product descriptions, resume parsing, job match scoring, SEO tags, and more | **BF2026** - 40% off every plan, valid 12 months | Ends Nov 30 | ✅ |
-| [Creative Tim](https://www.creative-tim.com/ui/black-friday-2026) | UI kits, templates and AI app-building kits; the Black Friday bundle includes AI kits, templates and App Builder credits. | Black Friday bundles from $129 one-time (up to 79% off), limited quantity | Through Nov 29 | ✅ |
 
 <!-- category-link -->
 [View all AI-powered tools for developers deals](https://ctrlfriday.com/?category=ai-powered-tools-for-developers&year=2026#deals)
