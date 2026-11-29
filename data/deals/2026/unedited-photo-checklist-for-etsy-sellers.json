@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Unedited Photo Checklist for Etsy Sellers",
+  "url": "https://firstmoverprojects.gumroad.com/l/lnfgc",
+  "categories": [
+    "marketing-seo"
+  ],
+  "description": "Checklist for auditing listing photos in an Etsy shop.",
+  "offer": "25% off with code **CYBER26**. Pay $6.75 instead of $9.",
+  "couponCodes": [
+    "CYBER26"
+  ],
+  "validity": "Ends Nov 30, 2026 at 11:59 p.m. CT",
+  "latest": null,
+  "addedAt": "2026-11-29T12:59:41+08:00"
+}

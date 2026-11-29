@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Drops Bot",
+  "url": "https://dropstab.com/products/drops-bot/subscription",
+  "categories": [
+    "finance-tools"
+  ],
+  "description": "Track cryptocurrency prices, wallets, and NFT activity with alerts.",
+  "offer": "40% off yearly plans compared with paying monthly, applied automatically. Advanced is listed at $209 for the year. The price is set in ETH and the USD equivalent can change.",
+  "couponCodes": [],
+  "validity": "Ends Dec 3, 2026 at 18:00 UTC",
+  "latest": null,
+  "addedAt": "2026-11-29T12:59:41+08:00"
+}

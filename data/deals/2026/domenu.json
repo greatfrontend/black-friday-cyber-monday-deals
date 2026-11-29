@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Domenu",
+  "url": "https://domenu.kalifi.ai/recipe-app-no-subscription/",
+  "categories": [
+    "health-and-fitness"
+  ],
+  "description": "Save recipes, plan meals, and build shopping lists on iPhone.",
+  "offer": "Lifetime Premium is $0.99 (was $24.99). The price is applied in the app automatically.",
+  "couponCodes": [],
+  "validity": "Nov 24 to Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T12:59:41+08:00"
+}

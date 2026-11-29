@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Cameleon",
+  "url": "https://caddora.ie/cameleon",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Safari extension that applies light or dark themes to websites.",
+  "offer": "Free on the Mac App Store (normally $2.99). No code needed.",
+  "couponCodes": [],
+  "validity": "Ends Dec 6, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T12:59:41+08:00"
+}

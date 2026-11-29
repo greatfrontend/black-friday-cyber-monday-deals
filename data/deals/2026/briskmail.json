@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Briskmail",
+  "url": "https://briskmail.app/pricing",
+  "categories": [
+    "productivity-tools"
+  ],
+  "description": "Native Gmail and Google Workspace email client for Apple silicon Macs.",
+  "offer": "The one-time license is $29 (normally $39 at launch) with code **BRISK29**, applied at checkout. Covers up to three Macs. Early access is limited to 30 licenses.",
+  "couponCodes": [
+    "BRISK29"
+  ],
+  "validity": "Ends Dec 1, 2026 at 11:59 p.m. PT",
+  "latest": null,
+  "addedAt": "2026-11-29T12:59:41+08:00"
+}

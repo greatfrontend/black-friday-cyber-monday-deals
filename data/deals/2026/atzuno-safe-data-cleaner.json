@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Atzuno Safe Data Cleaner",
+  "url": "https://www.atzuno.com/safe-data-cleaner/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Find what is using space on a Mac and review files before deleting them.",
+  "offer": "50% off the one-time license. Pay $12.49 instead of $24.99 with code **BF50**, applied at checkout.",
+  "couponCodes": [
+    "BF50"
+  ],
+  "validity": "Ends Dec 6, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T12:59:41+08:00"
+}

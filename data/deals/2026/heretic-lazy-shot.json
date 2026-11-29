@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Heretic Lazy Shot",
+  "url": "https://giglabo.com/heretic/applications/heretic-lazy-shot",
+  "categories": [
+    "screen-capture"
+  ],
+  "description": "Capture, annotate, and compose screenshots on Windows and Mac.",
+  "offer": "30% off every lifetime license with code **BF2026**, applied at checkout. The launch prices after the code are €10.49 for one device and €20.99 for three, before VAT.",
+  "couponCodes": [
+    "BF2026"
+  ],
+  "validity": "Ends Dec 31, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T12:59:41+08:00"
+}

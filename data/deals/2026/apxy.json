@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "APXY",
+  "url": "https://apxy.dev/",
+  "categories": [
+    "developer-tools"
+  ],
+  "description": "Inspect and mock HTTP requests from your apps during local development.",
+  "offer": "30% off APXY Pro with code **APXY2026**. Pay $69.30 once (was $99) for three devices and lifetime updates.",
+  "couponCodes": [
+    "APXY2026"
+  ],
+  "validity": "Limited-time offer",
+  "latest": null,
+  "addedAt": "2026-11-29T12:59:41+08:00"
+}

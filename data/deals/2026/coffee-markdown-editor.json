@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Coffee",
+  "url": "https://coffeetext.app/",
+  "categories": [
+    "productivity-tools"
+  ],
+  "description": "Markdown editor with search and PDF export for Mac, iPhone, and iPad.",
+  "offer": "30% off the first payment, applied automatically. US prices are $2.80 for the first month (was $4), $24.50 for the first year (was $35), or $66.50 once (was $95) with two years of updates.",
+  "couponCodes": [],
+  "validity": "Nov 24 to Dec 8, 2026 at 23:59 UTC",
+  "latest": null,
+  "addedAt": "2026-11-29T12:59:41+08:00"
+}

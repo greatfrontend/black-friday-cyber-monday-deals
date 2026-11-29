@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Almighty",
+  "url": "https://indiegoodies.com/almighty",
+  "categories": [
+    "utilities",
+    "desktop-customization"
+  ],
+  "description": "Customize hidden macOS settings and automate common desktop actions.",
+  "offer": "50% off the lifetime license with code **INDIEGOODIESBF26**. Pay $7.49 instead of $14.99.",
+  "couponCodes": [
+    "INDIEGOODIESBF26"
+  ],
+  "validity": "Nov 20 to Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T12:59:41+08:00"
+}

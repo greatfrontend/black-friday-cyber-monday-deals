@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Small-Business Income & Expense Workbook",
+  "url": "https://firstmoverprojects.gumroad.com/l/qzkgfo",
+  "categories": [
+    "business-tools",
+    "finance-tools"
+  ],
+  "description": "Spreadsheet for tracking business income, expenses, and contractor payments.",
+  "offer": "25% off with code **CYBER26**. Pay $14.25 instead of $19.",
+  "couponCodes": [
+    "CYBER26"
+  ],
+  "validity": "Ends Nov 30, 2026 at 11:59 p.m. CT",
+  "latest": null,
+  "addedAt": "2026-11-29T12:59:41+08:00"
+}

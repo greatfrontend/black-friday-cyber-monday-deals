@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Atzuno Photo & Video Cleaner",
+  "url": "https://www.atzuno.com/mac-photo-cleaner/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Find duplicate or similar photos and reclaim storage on Mac or iPhone.",
+  "offer": "Half price for the one-time unlock. The Mac app is $7.49 (was $14.99), including on the Mac App Store. On [iPhone](https://www.atzuno.com/phone/) it is €7.99 (was €15.99).",
+  "couponCodes": [],
+  "validity": "Ends Dec 6, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T12:59:41+08:00"
+}

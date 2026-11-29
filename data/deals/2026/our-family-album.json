@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Our Family Album",
+  "url": "https://ourfamilyalbum.com/black-friday",
+  "categories": [
+    "miscellaneous"
+  ],
+  "description": "Share family photos and videos in a private album on iPhone and iPad.",
+  "offer": "50% off the Premium yearly plan. Pay $24.99 USD instead of $49.99. The App Store applies the price automatically.",
+  "couponCodes": [],
+  "validity": "Nov 27 to Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-29T12:59:41+08:00"
+}

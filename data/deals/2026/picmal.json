@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Picmal",
+  "url": "https://picmal.app/pricing",
+  "categories": [
+    "design-tools",
+    "utilities"
+  ],
+  "description": "Convert, compress, and edit media and PDFs offline on Mac.",
+  "offer": "50% off one-time licenses. One Mac costs $14.50 (was $29). The **BLACKFRIDAY** code is applied at checkout.",
+  "couponCodes": [
+    "BLACKFRIDAY"
+  ],
+  "validity": "Ends Nov 30, 2026 at 11:59 p.m. PT",
+  "latest": null,
+  "addedAt": "2026-11-29T12:59:41+08:00"
+}
