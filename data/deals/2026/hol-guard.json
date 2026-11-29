@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "HOL Guard",
+  "url": "https://hol.org/guard",
+  "categories": [
+    "ai-powered-tools-for-developers",
+    "developer-tools"
+  ],
+  "description": "HOL Guard is a firewall for any AI agent. It sits between an agent and the tools it uses and checks actions before they execute. It blocks destructive deletes, malicious package installs, and leaks of private keys and credentials. Free to start.",
+  "offer": "30% off with code **PROTECT-YOUR-AGENT**",
+  "couponCodes": [
+    "PROTECT-YOUR-AGENT"
+  ],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-29T18:15:00-05:00"
+}
