@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "WhatPulse",
+  "url": "https://whatpulse.org/premium",
+  "categories": [
+    "productivity-tools"
+  ],
+  "description": "Track application use, screen time, and keyboard and mouse activity.",
+  "offer": "35% off Premium yearly with code **BFCM2026**.",
+  "couponCodes": [
+    "BFCM2026"
+  ],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T00:57:24+08:00"
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Draw3D",
+  "url": "https://draw3d.online/pricing",
+  "categories": [
+    "design-tools",
+    "general-ai-tools"
+  ],
+  "description": "Turn sketches and 3D compositions into rendered images and video.",
+  "offer": "30% off all plans with code **CYBER30**, applied at checkout.",
+  "couponCodes": [
+    "CYBER30"
+  ],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T00:57:24+08:00"
+}

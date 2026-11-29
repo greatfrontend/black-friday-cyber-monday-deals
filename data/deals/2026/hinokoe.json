@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Hinokoe",
+  "url": "https://apps.apple.com/us/app/hinokoe-every-word-kept/id6824444380",
+  "categories": [
+    "productivity-tools"
+  ],
+  "description": "Record and transcribe conversations on iPhone and Apple Watch.",
+  "offer": "The one-time Full Version unlock is $4.99 in the U.S. App Store, about half price. A seven-day trial is available.",
+  "couponCodes": [],
+  "validity": "Nov 27 to Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T00:57:24+08:00"
+}

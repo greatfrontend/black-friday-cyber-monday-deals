@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Yoohoo",
+  "url": "https://apps.apple.com/us/app/yoohoo-smart-alert-inbox/id6830055796",
+  "categories": [
+    "productivity-tools"
+  ],
+  "description": "Collect notifications from multiple services in one inbox and prioritize urgent alerts.",
+  "offer": "Yoohoo Plus is discounted in the App Store. Plus includes unlimited sources and a full alert history.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026 at 18:00 UTC",
+  "latest": null,
+  "addedAt": "2026-11-30T00:57:24+08:00"
+}

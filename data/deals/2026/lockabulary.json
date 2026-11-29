@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Lockabulary",
+  "url": "https://apps.apple.com/us/app/lockabulary-learn-vocabulary/id6827322789",
+  "categories": [
+    "productivity-tools"
+  ],
+  "description": "Practice vocabulary on iPhone or Mac before opening apps you want to spend less time in.",
+  "offer": "The one-time Lifetime unlock is $12.99 instead of $19.99 in the U.S. App Store.",
+  "couponCodes": [],
+  "validity": "Nov 26 to Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T00:57:24+08:00"
+}

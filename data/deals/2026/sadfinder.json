@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "SADFinder",
+  "url": "https://sadfinder.com/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Mac file manager with tabs, editable paths, and window snapping.",
+  "offer": "The lifetime license is $29 instead of $49 and includes all future updates.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T00:57:24+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Eagerness",
+  "url": "https://eagerness.ai/",
+  "categories": [
+    "general-ai-tools"
+  ],
+  "description": "Offline AI chat and writing assistant for Apple silicon Macs.",
+  "offer": "The one-time launch price is $69, then $99. Download by Dec 2 to keep the launch price after the seven-day trial.",
+  "couponCodes": [],
+  "validity": "Ends Dec 2, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T00:57:24+08:00"
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Slap Alert",
+  "url": "https://slapalert.com/",
+  "categories": [
+    "business-tools",
+    "desktop-customization"
+  ],
+  "description": "Get on-screen Mac notifications for sales from Stripe, Paddle, or Shopify.",
+  "offer": "50% off the paid unlock with code **BLACKFRIDAY50**. Pay $9.50 instead of $19 before applicable taxes.",
+  "couponCodes": [
+    "BLACKFRIDAY50"
+  ],
+  "validity": "Nov 27 to Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T00:57:24+08:00"
+}

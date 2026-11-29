@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "ANT (Advanced Network Toolkit)",
+  "url": "https://www.anttoolkit.com/",
+  "categories": [
+    "developer-tools",
+    "utilities"
+  ],
+  "description": "Native Mac tools for configuring and troubleshooting networks.",
+  "offer": "30% off with code **BLACKFRIDAY26**. The one-time license for two Macs is $34.30 or €34.30 instead of $49 or €49.",
+  "couponCodes": [
+    "BLACKFRIDAY26"
+  ],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T00:57:24+08:00"
+}
