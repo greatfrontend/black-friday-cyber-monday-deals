@@ -1,0 +1,13 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "August Cyber",
+  "url": "https://august.so?utm_source=greatfrontend&utm_medium=deal-list&utm_campaign=black-friday-2026",
+  "categories": [
+    "developer-tools"
+  ],
+  "description": "Open-source Rust security CLI (Apache-2.0) and isolated cloud sandboxes hard-locked to domains you verify for API, GraphQL, and MCP testing.",
+  "offer": "**24 free cloud sandbox hours** (Small & Default VMs, no credit card, auto-applied) plus Apache-2.0 Rust CLI free forever",
+  "validity": "Ends Dec 1, 2026 at 23:59 PT",
+  "latest": true,
+  "addedAt": "2026-11-29T08:45:00Z"
+}
