@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "ProWebLook",
+  "url": "https://proweblook.com/pricing",
+  "categories": [
+    "developer-tools",
+    "ai-powered-tools-for-developers"
+  ],
+  "description": "Developer verification and data API suite covering WhatsApp Number Checker, Phone Validator, Email Verifier, Caller ID, 62-DNSBL Blacklist Checker, Sub-10ms Edge IP Geolocation, Social Scrapers, and a 19-tool Remote MCP Server. One-time credits never expire.",
+  "offer": "**30% off** all never-expiring one-time credit packs and recurring subscriptions with code **BFCM2026** (stacks with 20% Annual discount for up to **44% off**). WhatsApp 500 $9.99 → $6.99, Email 10K $29 → $20.30, Phone 10K $15 → $10.50, Unlimited Edge GeoIP $4.99 → $3.49/mo.",
+  "couponCodes": [
+    "BFCM2026"
+  ],
+  "validity": "Nov 29 – Dec 16, 2026 (UTC)",
+  "latest": null,
+  "addedAt": "2026-11-29T20:25:26+08:00"
+}
