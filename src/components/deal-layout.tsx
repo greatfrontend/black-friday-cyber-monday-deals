@@ -8,6 +8,8 @@ export interface DealLayoutItem {
   cardProps: ComponentProps<typeof DealCard>;
 }
 
+const staticCardLimit = 60;
+
 function DealList(props: ComponentProps<'ul'>) {
   return <ul {...props} aria-label="Deals" />;
 }
@@ -23,7 +25,7 @@ export function DealLayout({ items, view }: { items: DealLayoutItem[]; view: 'gr
 
   useEffect(() => setCanMeasure(true), []);
 
-  // Measured layouts need a browser. Keep complete, readable cards in static HTML.
+  // Keep the initial static HTML bounded; Masonic renders the full list after hydration.
   if (!canMeasure) {
     return (
       <ul
@@ -36,7 +38,7 @@ export function DealLayout({ items, view }: { items: DealLayoutItem[]; view: 'gr
             : 'grid-cols-3 gap-4 max-[1199px]:grid-cols-2 max-[600px]:grid-cols-1 max-[600px]:gap-3.5',
         )}
       >
-        {items.map(({ id, cardProps }) => (
+        {items.slice(0, staticCardLimit).map(({ id, cardProps }) => (
           <li key={id}>
             <DealCard {...cardProps} />
           </li>
