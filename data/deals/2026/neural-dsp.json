@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Neural DSP",
+  "url": "https://neuraldsp.com/",
+  "categories": [
+    "design-tools"
+  ],
+  "description": "Guitar and bass amplifier, cabinet, and effects plug-ins.",
+  "offer": "50% off plug-ins and €10 in store credit for each €100 spent on plug-ins in a single order.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

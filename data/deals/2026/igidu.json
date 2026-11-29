@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Igidu",
+  "url": "https://igidu.app/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Use supported game controllers and peripherals on Mac.",
+  "offer": "Pro is $9.99 instead of $14.99, applied automatically. Applicable taxes are extra.",
+  "couponCodes": [],
+  "validity": "Ends Dec 2, 2026 at 11:59 p.m. CT",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

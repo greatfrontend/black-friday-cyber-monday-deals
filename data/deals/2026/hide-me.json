@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "hide.me VPN",
+  "url": "https://hide.me/en/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Personal VPN for desktop and mobile devices.",
+  "offer": "The Black Friday plan works out to $2.33 per month and includes six extra months.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

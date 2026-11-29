@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Yubico",
+  "url": "https://www.yubico.com/nl/store/2026/black-friday-sale/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Hardware security keys for passkeys and multi-factor authentication.",
+  "offer": "15% off up to four eligible YubiKey 5, YubiKey Bio, or Security Key Series keys in the Netherlands store.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026 at 11:59 p.m. PT",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

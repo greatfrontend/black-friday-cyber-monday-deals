@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Highground Kit",
+  "url": "https://itch.io/s/224793/black-friday-highground-kit-40-off",
+  "categories": [
+    "ui-kits-starter-kits"
+  ],
+  "description": "React and FastAPI starter with account, billing, and deployment scaffolding.",
+  "offer": "40% off the starter kit.",
+  "couponCodes": [],
+  "validity": "Ends Dec 2, 2026 at 18:00 UTC",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

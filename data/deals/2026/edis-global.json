@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "EDIS Global",
+  "url": "https://www.edisglobal.com/black-friday",
+  "categories": [
+    "developer-infrastructure"
+  ],
+  "description": "Host applications on virtual private servers in multiple regions.",
+  "offer": "25% off annual VPS orders at eight locations. New VPS orders get 1 TB of traffic pool credit instead of 100 GB.",
+  "couponCodes": [],
+  "validity": "Nov 24 to Dec 6, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

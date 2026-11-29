@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Cinematic Studio Series",
+  "url": "https://cinematicstudioseries.com/",
+  "categories": [
+    "design-kits"
+  ],
+  "description": "Orchestral sample libraries for Kontakt Player.",
+  "offer": "25% off in the Black Friday sale. Cannot be combined with another discount.",
+  "couponCodes": [],
+  "validity": "Nov 23 to Dec 2, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

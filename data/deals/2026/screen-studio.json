@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Screen Studio",
+  "url": "https://screen.studio/pricing",
+  "categories": [
+    "screen-capture"
+  ],
+  "description": "Record and polish Mac screen recordings with automatic zooms.",
+  "offer": "40% off the first year with code **BLACKFRIDAY26**.",
+  "couponCodes": [
+    "BLACKFRIDAY26"
+  ],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

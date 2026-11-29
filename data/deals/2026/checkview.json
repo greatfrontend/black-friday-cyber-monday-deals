@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "CheckView",
+  "url": "https://checkview.io/black-friday/",
+  "categories": [
+    "developer-tools"
+  ],
+  "description": "Automated testing for WordPress forms and WooCommerce checkout flows.",
+  "offer": "Essentials is $19 per month instead of $35 with code **BF26LIFE**, locked in while subscribed. Limited to the first 50 customers.",
+  "couponCodes": [
+    "BF26LIFE"
+  ],
+  "validity": "Nov 23 to Dec 4, 2026 or until all 50 spots are claimed",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

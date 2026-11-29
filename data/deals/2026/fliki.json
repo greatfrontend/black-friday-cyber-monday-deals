@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Fliki",
+  "url": "https://fliki.ai/pricing",
+  "categories": [
+    "design-tools",
+    "general-ai-tools"
+  ],
+  "description": "Create narrated videos from text, images, and other media.",
+  "offer": "50% off annual Standard and Premium plans with code **FLIKIBFCM50**, applied at checkout.",
+  "couponCodes": [
+    "FLIKIBFCM50"
+  ],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

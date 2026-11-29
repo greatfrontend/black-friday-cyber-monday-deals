@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "BlenderKit",
+  "url": "https://www.blendkit.com/",
+  "categories": [
+    "design-kits"
+  ],
+  "description": "Download models, materials, brushes, and add-ons for Blender.",
+  "offer": "33% off the Full plan and eligible add-ons.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

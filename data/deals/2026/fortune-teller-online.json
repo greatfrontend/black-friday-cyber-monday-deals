@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "FortuneTellerOnline",
+  "url": "https://www.fortunetelleronline.app/",
+  "categories": [
+    "miscellaneous"
+  ],
+  "description": "Interactive astrology and fortune-reading tools.",
+  "offer": "Up to 90% off eligible plans and packs, with up to 10 times the credits.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

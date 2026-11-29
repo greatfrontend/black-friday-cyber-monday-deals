@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Python Morsels",
+  "url": "https://www.pythonmorsels.com/lifetime-access-sale/",
+  "categories": [
+    "developer-courses"
+  ],
+  "description": "Practice Python with exercises, screencasts, and short lessons.",
+  "offer": "$649 for lifetime access, paid once.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

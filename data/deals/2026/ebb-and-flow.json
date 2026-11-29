@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "ebb&flow",
+  "url": "https://ebbandflow.audio/",
+  "categories": [
+    "design-tools"
+  ],
+  "description": "Virtual synthesizers and orchestral instruments for music production.",
+  "offer": "Up to 40% off instruments.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

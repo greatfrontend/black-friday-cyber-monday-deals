@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "InVideo",
+  "url": "https://invideo.io/pricing/",
+  "categories": [
+    "design-tools",
+    "general-ai-tools"
+  ],
+  "description": "Create and edit videos with AI and stock media.",
+  "offer": "Up to 60% off eligible plans during the sale.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

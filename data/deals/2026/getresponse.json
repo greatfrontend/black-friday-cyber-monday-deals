@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "GetResponse",
+  "url": "https://www.getresponse.com/pricing",
+  "categories": [
+    "marketing-seo"
+  ],
+  "description": "Create email campaigns, landing pages, and automated marketing workflows.",
+  "offer": "Up to 40% off during Black Friday.",
+  "couponCodes": [],
+  "validity": "Ends Dec 3, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

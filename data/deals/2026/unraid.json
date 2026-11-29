@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Unraid",
+  "url": "https://account.unraid.net/buy",
+  "categories": [
+    "developer-infrastructure"
+  ],
+  "description": "Run a home or small-business NAS and application server.",
+  "offer": "20% off Starter and 25% off Unleashed. Add a second license at 50% off retail at checkout.",
+  "couponCodes": [],
+  "validity": "Nov 25 to Nov 30, 2026 at 11:59 p.m. PT",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

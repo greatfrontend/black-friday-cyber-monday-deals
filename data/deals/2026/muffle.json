@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Muffle",
+  "url": "https://www.getmuffle.com/",
+  "categories": [
+    "productivity-tools",
+    "desktop-customization"
+  ],
+  "description": "Blur everything around the active window on Mac to reduce distractions.",
+  "offer": "50% off with code **BLACKFRIDAY26**.",
+  "couponCodes": [
+    "BLACKFRIDAY26"
+  ],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Right Suite",
+  "url": "https://www.rightsuite.co/",
+  "categories": [
+    "business-tools"
+  ],
+  "description": "Test pricing, messaging, and product decisions with simulated buyers.",
+  "offer": "The first month of Starter is free with code **BLACKFRIDAY**. Regular price is $4.99 per month.",
+  "couponCodes": [
+    "BLACKFRIDAY"
+  ],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

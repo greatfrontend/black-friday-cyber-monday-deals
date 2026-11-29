@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "ChemiCloud",
+  "url": "https://chemicloud.com/black-friday-web-hosting-deals",
+  "categories": [
+    "developer-infrastructure"
+  ],
+  "description": "Managed web hosting with site migration support.",
+  "offer": "Up to 88% off hosting. Eligible 36-month plans start at $1.49 per month.",
+  "couponCodes": [],
+  "validity": "Ends Dec 7, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

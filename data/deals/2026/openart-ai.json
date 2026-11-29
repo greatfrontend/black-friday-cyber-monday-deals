@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "OpenArt",
+  "url": "https://openart.ai/promotions/black-friday/",
+  "categories": [
+    "design-tools",
+    "general-ai-tools"
+  ],
+  "description": "Generate and edit images and videos with AI tools.",
+  "offer": "Up to 40% off the first year of personal annual plans, plus up to 50% off selected models for eligible Pro or Wonder purchases and upgrades. Applied automatically.",
+  "couponCodes": [],
+  "validity": "Nov 16 to Nov 30, 2026 at 11:59 p.m. PT",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

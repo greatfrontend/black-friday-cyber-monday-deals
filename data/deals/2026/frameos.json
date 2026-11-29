@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "FrameOS",
+  "url": "https://www.tryframeos.com/",
+  "categories": [
+    "screen-capture"
+  ],
+  "description": "Record and edit mobile device screens on Mac for demos and tutorials.",
+  "offer": "The one-time personal license for up to three Macs is $19 instead of $39, applied at checkout.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026 at 23:59 UK time",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

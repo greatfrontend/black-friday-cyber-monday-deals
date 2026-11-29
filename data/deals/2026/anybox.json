@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Anybox",
+  "url": "https://anybox.app/",
+  "categories": [
+    "productivity-tools"
+  ],
+  "description": "Collect and search bookmarks across Mac, iPhone, and iPad.",
+  "offer": "Up to 40% off Anybox Pro.",
+  "couponCodes": [],
+  "validity": "Ends Dec 2, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

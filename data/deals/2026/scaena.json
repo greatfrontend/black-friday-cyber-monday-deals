@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Scaena",
+  "url": "https://apps.apple.com/us/app/scaena-tv-movie-tracker/id6787125515",
+  "categories": [
+    "miscellaneous"
+  ],
+  "description": "Track television shows, movies, anime, and upcoming episodes on iPhone or iPad.",
+  "offer": "Scaena Pro is $24.99 once instead of $34.99. Annual is $9.99 for the first year, then $12.99 per year.",
+  "couponCodes": [],
+  "validity": "Ends Dec 2, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

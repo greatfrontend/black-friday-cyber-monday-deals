@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "iStat Menus",
+  "url": "https://bjango.com/mac/istatmenus/",
+  "categories": [
+    "utilities",
+    "desktop-customization"
+  ],
+  "description": "Monitor CPU, memory, network, and other system activity from the Mac menu bar.",
+  "offer": "50% off iStat Menus during the Black Friday sale.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

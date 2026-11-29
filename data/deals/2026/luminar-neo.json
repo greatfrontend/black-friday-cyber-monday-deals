@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Luminar Neo",
+  "url": "https://skylum.com/luminar",
+  "categories": [
+    "design-tools"
+  ],
+  "description": "Edit and retouch photos with AI tools on desktop and mobile.",
+  "offer": "Up to 77% off for new customers. Upgrades are available for existing Luminar users.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Higgsfield AI",
+  "url": "https://higgsfield.ai/blog/higgsfield-black-friday-2026",
+  "categories": [
+    "design-tools",
+    "general-ai-tools"
+  ],
+  "description": "Generate and edit video and images with AI models.",
+  "offer": "Up to 86% off eligible passes, credit packs, and add-ons in the Black Friday Market.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

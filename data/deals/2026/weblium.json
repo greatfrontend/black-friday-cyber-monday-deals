@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Weblium",
+  "url": "https://weblium.com/",
+  "categories": [
+    "design-tools"
+  ],
+  "description": "Build and publish websites with a visual editor and templates.",
+  "offer": "30% off annual plans, with seven bonuses.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

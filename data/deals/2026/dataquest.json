@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Dataquest",
+  "url": "https://www.dataquest.io/plans/",
+  "categories": [
+    "developer-courses"
+  ],
+  "description": "Learn Python, SQL, and data science through hands-on projects.",
+  "offer": "57% off Lifetime Premium during the sale.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

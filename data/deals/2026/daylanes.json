@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Daylanes",
+  "url": "https://daylanes.app/",
+  "categories": [
+    "productivity-tools",
+    "developer-tools"
+  ],
+  "description": "Track time spent across work and coding-agent sessions on Mac.",
+  "offer": "50% off the one-time license with code **BLACKFRIDAY**. Pay $19.50 instead of $39.",
+  "couponCodes": [
+    "BLACKFRIDAY"
+  ],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Shymea",
+  "url": "https://www.shymea.com/pricing/",
+  "categories": [
+    "miscellaneous"
+  ],
+  "description": "Birth-chart astrology app with reports and readings.",
+  "offer": "New Premium subscribers pay $59.99 for the first year, then $89.99 per year.",
+  "couponCodes": [],
+  "validity": "Ends Dec 2, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

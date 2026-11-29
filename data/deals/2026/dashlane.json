@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Dashlane",
+  "url": "https://www.dashlane.com/pricing-personal",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Manage passwords and passkeys across devices.",
+  "offer": "60% off personal plans in the Black Friday sale.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

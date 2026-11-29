@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "DeleteMe",
+  "url": "https://joindeleteme.com/deals/black-friday/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Remove personal information from data brokers and monitor for new listings.",
+  "offer": "30% off privacy protection plans.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

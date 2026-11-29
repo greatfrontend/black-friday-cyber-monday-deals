@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Tagshop AI",
+  "url": "https://tagshop.ai/",
+  "categories": [
+    "marketing-seo",
+    "general-ai-tools"
+  ],
+  "description": "Create product and creator-style videos for marketing.",
+  "offer": "Up to 51% off in the Black Friday sale.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

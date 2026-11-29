@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Vue PDF Viewer",
+  "url": "https://www.vue-pdf-viewer.dev/pricing",
+  "categories": [
+    "developer-tools"
+  ],
+  "description": "Embed an interactive PDF viewer in Vue applications.",
+  "offer": "Up to 50% off during the Black Friday sale.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

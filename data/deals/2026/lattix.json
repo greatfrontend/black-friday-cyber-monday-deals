@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Lattix",
+  "url": "https://www.lattix.app/",
+  "categories": [
+    "desktop-customization",
+    "productivity-tools"
+  ],
+  "description": "Launch groups of apps, files, and URLs across Mac spaces and monitors.",
+  "offer": "50% off with code **BLACKFRIDAY26**.",
+  "couponCodes": [
+    "BLACKFRIDAY26"
+  ],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

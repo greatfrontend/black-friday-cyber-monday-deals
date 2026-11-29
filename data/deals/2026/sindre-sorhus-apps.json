@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Sindre Sorhus Apps",
+  "url": "https://sindresorhus.com/apps/discounts",
+  "categories": [
+    "utilities",
+    "productivity-tools"
+  ],
+  "description": "Mac apps for calendars, transcription, clipboard cleanup, and other everyday tasks.",
+  "offer": "Up to 50% off selected apps. Dato is 30% off, Aiko is 20% off, and Velja and Text Lens are 40% off.",
+  "couponCodes": [],
+  "validity": "Nov 24 to Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

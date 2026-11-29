@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Flurotron",
+  "url": "https://apps.apple.com/us/app/flurotron/id6822368934",
+  "categories": [
+    "desktop-customization"
+  ],
+  "description": "A retro spectrum analyzer for Mac audio.",
+  "offer": "$1.99 for the Mac App Store app during the sale.",
+  "couponCodes": [],
+  "validity": "Ends Dec 2, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "ClipBook",
+  "url": "https://clipbook.app/",
+  "categories": [
+    "productivity-tools"
+  ],
+  "description": "Save and search clipboard history on Mac.",
+  "offer": "The one-time license is $7.49 instead of $14.99 with code **BLACK26**, applied at checkout.",
+  "couponCodes": [
+    "BLACK26"
+  ],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

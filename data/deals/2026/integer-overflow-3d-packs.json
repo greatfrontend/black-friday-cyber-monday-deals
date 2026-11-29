@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Integer Overflow 3D Asset Packs",
+  "url": "https://itch.io/s/216757/black-friday-sale",
+  "categories": [
+    "design-kits"
+  ],
+  "description": "Low-poly 3D asset packs for game development.",
+  "offer": "40% off individual packs or $62.04 for the bundle instead of $103.44.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

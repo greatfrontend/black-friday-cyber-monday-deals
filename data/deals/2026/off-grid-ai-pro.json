@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Off Grid AI Pro",
+  "url": "https://getoffgridai.co/pro/",
+  "categories": [
+    "general-ai-tools"
+  ],
+  "description": "Run an AI assistant on your own hardware.",
+  "offer": "The one-time Pro license is $39.99 instead of $119.",
+  "couponCodes": [],
+  "validity": "Limited-time offer",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

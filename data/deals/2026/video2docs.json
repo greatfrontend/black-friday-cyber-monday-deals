@@ -1,0 +1,18 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "video2docs",
+  "url": "https://video2docs.com/",
+  "categories": [
+    "productivity-tools",
+    "screen-capture"
+  ],
+  "description": "Turn recorded walkthroughs into written guides with screenshots.",
+  "offer": "30% off Basic, Pro, and Plus credit packs with **BLACKFRIDAY30**. The first 20 teams get Team for $59 per month instead of $79 with **BLACKFRIDAYTEAM**, while subscribed.",
+  "couponCodes": [
+    "BLACKFRIDAY30",
+    "BLACKFRIDAYTEAM"
+  ],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "BoxCompute",
+  "url": "https://boxcompute.ai/",
+  "categories": [
+    "developer-infrastructure"
+  ],
+  "description": "Cloud Linux machines for development and AI agents.",
+  "offer": "The founding plan is $15.99 per month with the rate locked in. Limited to 20 spots.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026 at 11:59 p.m. MYT (UTC+8)",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

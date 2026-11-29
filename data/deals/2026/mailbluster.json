@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "MailBluster",
+  "url": "https://mailbluster.com/offer",
+  "categories": [
+    "marketing-seo"
+  ],
+  "description": "Send email campaigns and manage subscribers and automation.",
+  "offer": "Pro with your own SMTP is $6 instead of $60 per year with **MBBFCM26**. Sending costs $0.60 per 1,000 emails.",
+  "couponCodes": [
+    "MBBFCM26"
+  ],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

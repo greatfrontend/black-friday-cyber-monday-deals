@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "OptimizeCamp",
+  "url": "https://optimizecamp.com/",
+  "categories": [
+    "marketing-seo"
+  ],
+  "description": "Track brand mentions across AI search and chat platforms.",
+  "offer": "30% off every plan.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

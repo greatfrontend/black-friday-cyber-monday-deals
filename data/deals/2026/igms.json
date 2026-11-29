@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "iGMS",
+  "url": "https://www.igms.com/",
+  "categories": [
+    "business-tools"
+  ],
+  "description": "Manage calendars and messages for vacation rentals across booking platforms.",
+  "offer": "80% off the first three months, paid upfront, plus free setup. For accounts without an active paid subscription.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026 at 23:59 GMT",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

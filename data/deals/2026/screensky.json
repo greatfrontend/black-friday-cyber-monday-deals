@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "ScreenSky",
+  "url": "https://screensky.io/pricing/",
+  "categories": [
+    "productivity-tools"
+  ],
+  "description": "Mac task, focus, and break reminders.",
+  "offer": "A one-Mac license with one year of updates is $9.99 instead of $19.99. Five lifetime licenses with updates are $99.99 instead of $200.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

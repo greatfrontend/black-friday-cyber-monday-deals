@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "LATW AI Translation Plugins",
+  "url": "https://latw.ai/black-week/",
+  "categories": [
+    "developer-tools"
+  ],
+  "description": "Translation plugins for WordPress, including support for WPML and Polylang.",
+  "offer": "33% off the first year of Pro with code **BW33**. Starts at $32.83 for the first year.",
+  "couponCodes": [
+    "BW33"
+  ],
+  "validity": "Nov 24 to Dec 2, 2026 at 23:59 UTC",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

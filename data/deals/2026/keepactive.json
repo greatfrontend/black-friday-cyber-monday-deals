@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "KeepActive",
+  "url": "https://www.kickidler.com/",
+  "categories": [
+    "business-tools"
+  ],
+  "description": "Employee time tracking and team activity reporting.",
+  "offer": "30% off eligible plans with code **BLACKFRIDAY2026**.",
+  "couponCodes": [
+    "BLACKFRIDAY2026"
+  ],
+  "validity": "Nov 16 to Dec 2, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}

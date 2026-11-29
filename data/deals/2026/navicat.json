@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Navicat",
+  "url": "https://www.navicat.com/en/store",
+  "categories": [
+    "developer-tools"
+  ],
+  "description": "Database management tools for SQL and NoSQL products.",
+  "offer": "30% off eligible products in the Black Friday sale.",
+  "couponCodes": [],
+  "validity": "Ends Nov 29, 2026 at 23:59 ET",
+  "latest": null,
+  "addedAt": "2026-11-30T04:57:24+08:00"
+}
