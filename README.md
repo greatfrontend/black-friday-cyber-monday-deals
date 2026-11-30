@@ -144,7 +144,7 @@ Get a **homepage hero slot**, a **pinned deal** with a Sponsored badge, and a me
 
 | **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
 | :- | :- | :- | :- | :- |
-| [LabEx](https://labex.io/learn) | Learn Linux, DevOps & Cybersecurity with Hands-on Labs | Black Friday 2026: **2026BF30** - 30% off or **2026BF50** - 50% off | Ends about Nov 28 | ✅ |
+| [LabEx](https://labex.io/pricing) | Learn Linux, DevOps & Cybersecurity with Hands-on Labs | One year of Pro is $69.90 instead of $99 with code **2026BF30**. Two years of Pro is $99.90 instead of $199 with code **2026BF50**. | Limited-time offer | ✅ |
 | [Nil Coalescing Swift and SwiftUI books](https://nilcoalescing.com/black-friday) | In-depth ebooks on SwiftUI, Swift Charts and the Swift language by Natalia Panferova, plus the SwiftFairy code review tool. | 30% off all books ($35 to $25 each), SwiftFairy and apps | Nov 18 to Dec 2 | ✅ |
 | [macOS Apps Step by Step and Escape from Tutorial Hell](https://troz.net/post/2026/black_friday_2026/) | Self-published Swift and macOS development books by Sarah Reichelt, with lifetime updates. | 30% off both books | Until Dec 3 | ✅ |
 | [Exploring Java Libraries: A Developer's Guide (Volume 1)](https://leanpub.com/java-libraries-guide-1/c/BLACKFRIDAY50) | Practical guide covering 250 Java libraries for Core Systems, NIO, Concurrency, and JVM internals. | 50% off ($19.99 to $10.00) with code **BLACKFRIDAY50** (auto-applied on Leanpub, also on Gumroad) | Nov 25 to Dec 10, 2026 | ✅ |

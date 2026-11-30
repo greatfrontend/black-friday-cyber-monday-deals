@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "LumozAI",
+  "url": "https://lumozai.com/pricing",
+  "categories": [
+    "ai-powered-tools-for-developers",
+    "design-tools"
+  ],
+  "description": "Generate images, video, and audio through an API or web studio.",
+  "offer": "Get 15% bonus credits on top-ups of $10 or more, 25% at $25, 35% at $50, and 40% at $100. The bonus applies automatically, up to $100 per account.",
+  "couponCodes": [],
+  "validity": "Ends Dec 3, 2026 at 11:59 p.m. PT",
+  "latest": null,
+  "addedAt": "2026-11-30T17:08:09+08:00"
+}
