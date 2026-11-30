@@ -27,7 +27,7 @@ export default defineConfig({
         },
         tailwindcss(),
         voidPlugin(),
-        voidReact({ react: { compiler: true } }),
+        voidReact({ react: { compiler: true }, viewTransitions: true }),
       ],
   fmt: {
     printWidth: 100,
