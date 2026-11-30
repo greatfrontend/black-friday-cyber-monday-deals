@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Store Shot Preflight",
+  "url": "https://itch.io/s/227947/store-shot-preflight-black-friday-offer",
+  "categories": [
+    "developer-tools",
+    "design-tools"
+  ],
+  "description": "Check dimensions, transparency, and missing localizations in iPhone and iPad App Store screenshots.",
+  "offer": "75% off the one-time purchase ($4.75 instead of $19). No code needed.",
+  "couponCodes": [],
+  "validity": "Ends Dec 2, 2026",
+  "latest": null,
+  "addedAt": "2026-11-30T21:07:45+08:00"
+}
