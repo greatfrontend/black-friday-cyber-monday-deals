@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "GemPages",
+  "url": "https://gempages.net/pages/bfcm-2026",
+  "categories": [
+    "design-tools",
+    "business-tools"
+  ],
+  "description": "Build Shopify storefront pages and sales funnels with a visual editor.",
+  "offer": "20% off the first three monthly payments on a paid monthly plan for stores that have never paid for GemPages.",
+  "couponCodes": [],
+  "validity": "Ends Dec 31, 2026 at 11:59 p.m. UTC",
+  "latest": null,
+  "addedAt": "2026-12-01T05:08:51+08:00"
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "TLinky",
+  "url": "https://tlinky.com/pricing/",
+  "categories": [
+    "marketing-seo"
+  ],
+  "description": "Create short links, QR codes, and link-in-bio pages, then track engagement.",
+  "offer": "50% off Pro plans with code **BF50**.",
+  "couponCodes": [
+    "BF50"
+  ],
+  "validity": "Ends Dec 10, 2026",
+  "latest": null,
+  "addedAt": "2026-12-01T05:08:51+08:00"
+}

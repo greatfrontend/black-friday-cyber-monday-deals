@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "YIX",
+  "url": "https://yix.ai/pricing",
+  "categories": [
+    "design-tools",
+    "general-ai-tools"
+  ],
+  "description": "Generate and edit images and short videos from prompts or photos.",
+  "offer": "50% off the first month of monthly plans, applied at checkout. Starter is $9.95, Pro is $24.95, and Max is $49.95 for the first month.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026 at 00:00 UTC",
+  "latest": null,
+  "addedAt": "2026-12-01T05:08:51+08:00"
+}

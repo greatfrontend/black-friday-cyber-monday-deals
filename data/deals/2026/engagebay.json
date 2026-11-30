@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "EngageBay",
+  "url": "https://www.engagebay.com/offer",
+  "categories": [
+    "business-tools",
+    "marketing-seo"
+  ],
+  "description": "CRM with email marketing, sales automation, and customer support tools.",
+  "offer": "40% off all plans. New customers who claim the offer also get 50,000 email credits, first-campaign design, and HubSpot migration assistance.",
+  "couponCodes": [],
+  "validity": "Nov 9 to Dec 4, 2026",
+  "latest": null,
+  "addedAt": "2026-12-01T05:08:51+08:00"
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "VEED",
+  "url": "https://www.veed.io/tools/black-friday",
+  "categories": [
+    "design-tools",
+    "social-media-tools"
+  ],
+  "description": "Edit videos in the browser with captions, screen recording, and AI tools.",
+  "offer": "30% off the first year or the first monthly payment with code **BLACKFRIDAY30**. Enterprise is excluded.",
+  "couponCodes": [
+    "BLACKFRIDAY30"
+  ],
+  "validity": "Nov 24 to Dec 2, 2026",
+  "latest": null,
+  "addedAt": "2026-12-01T05:08:51+08:00"
+}

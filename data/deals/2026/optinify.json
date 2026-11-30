@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Optinify",
+  "url": "https://optinify.ai/pricing",
+  "categories": [
+    "marketing-seo",
+    "business-tools"
+  ],
+  "description": "Create interactive Shopify pop-ups for email and SMS signups.",
+  "offer": "40% off paid plans for Cyber Monday. Starter is listed at $29.40 per store per month.",
+  "couponCodes": [],
+  "validity": "Ends Dec 20, 2026",
+  "latest": null,
+  "addedAt": "2026-12-01T05:08:51+08:00"
+}

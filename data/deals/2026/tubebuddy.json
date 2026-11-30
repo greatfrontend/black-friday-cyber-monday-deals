@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "TubeBuddy",
+  "url": "https://www.tubebuddy.com/black-friday",
+  "categories": [
+    "social-media-tools"
+  ],
+  "description": "Research YouTube keywords, test thumbnails, and manage channel publishing.",
+  "offer": "50% off annual or 20% off monthly creator licenses for up to one year. Legend annual includes the Thumbnail Academy course. No code needed.",
+  "couponCodes": [],
+  "validity": "Ends Dec 6, 2026",
+  "latest": null,
+  "addedAt": "2026-12-01T05:08:51+08:00"
+}

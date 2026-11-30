@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "HeatherStudio",
+  "url": "https://bf2026.heatherstudio.com/",
+  "categories": [
+    "design-courses",
+    "design-kits"
+  ],
+  "description": "Courses, niche research, and AI prompt packs for designers selling digital products.",
+  "offer": "25% to 50% off courses, research, and prompt packs. Discounts are applied automatically.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026 at 11:59 p.m. ET",
+  "latest": null,
+  "addedAt": "2026-12-01T05:08:51+08:00"
+}

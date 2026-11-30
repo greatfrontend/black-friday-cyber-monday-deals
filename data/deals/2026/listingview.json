@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "ListingView",
+  "url": "https://listingview.io/pricing",
+  "categories": [
+    "marketing-seo",
+    "business-tools"
+  ],
+  "description": "Research Etsy listings, track shops and keywords, and create product mockups.",
+  "offer": "40% off Plus and 30% off other paid plans on monthly or annual billing while you stay subscribed. Annual plans include two extra months.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026 at 11:59 p.m. PT",
+  "latest": null,
+  "addedAt": "2026-12-01T05:08:51+08:00"
+}

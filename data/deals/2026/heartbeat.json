@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Heartbeat",
+  "url": "https://www.heartbeat.chat/black-friday",
+  "categories": [
+    "business-tools"
+  ],
+  "description": "Host an online community with courses, events, and member discussions.",
+  "offer": "40% off the first year on annual plans. First-time subscribers can also choose 20% off monthly billing for 12 months.",
+  "couponCodes": [],
+  "validity": "Ends Dec 4, 2026 at 11:59 p.m. PT",
+  "latest": null,
+  "addedAt": "2026-12-01T05:08:51+08:00"
+}

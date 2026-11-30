@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Refbox",
+  "url": "https://ref.box/",
+  "categories": [
+    "design-tools"
+  ],
+  "description": "Keep images, color palettes, notes, and other visual references in floating boards on Mac or Windows.",
+  "offer": "50% off the one-time personal license for up to three devices.",
+  "couponCodes": [],
+  "validity": "Ends Dec 2, 2026",
+  "latest": null,
+  "addedAt": "2026-12-01T05:08:51+08:00"
+}

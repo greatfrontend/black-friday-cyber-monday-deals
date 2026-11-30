@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Budget Flow",
+  "url": "https://apps.apple.com/us/app/budget-flow-expense-tracker/id1640091876",
+  "categories": [
+    "finance-tools"
+  ],
+  "description": "Track spending and budgets across iPhone, iPad, Mac, and Apple Watch.",
+  "offer": "50% off the lifetime unlock in the U.S. App Store ($34.99 instead of $69.99).",
+  "couponCodes": [],
+  "validity": "Nov 27 to Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-12-01T05:08:51+08:00"
+}

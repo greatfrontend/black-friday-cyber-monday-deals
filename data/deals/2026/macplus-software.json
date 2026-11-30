@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "MacPlus Software",
+  "url": "https://noteifyapp.com/special-offers/",
+  "categories": [
+    "desktop-customization",
+    "utilities"
+  ],
+  "description": "Mac utilities for managing windows, switching apps, finding tabs, and organizing files.",
+  "offer": "30% off eligible one-time purchases, including lifetime licenses, with code **MACPLUSBLACKFRIDAY26**. The sale page applies the code for you.",
+  "couponCodes": [
+    "MACPLUSBLACKFRIDAY26"
+  ],
+  "validity": "Ends Nov 30, 2026",
+  "latest": null,
+  "addedAt": "2026-12-01T05:08:51+08:00"
+}

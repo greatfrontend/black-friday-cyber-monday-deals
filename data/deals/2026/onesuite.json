@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "OneSuite",
+  "url": "https://onesuite.io/bfcm-offer/",
+  "categories": [
+    "business-tools"
+  ],
+  "description": "Manage client projects, time tracking, and portals for an agency or freelance business.",
+  "offer": "30% off Pro for the first six months ($6.30 instead of $9 per user per month) with code **BFCM26**. Includes setup and migration.",
+  "couponCodes": [
+    "BFCM26"
+  ],
+  "validity": "Ends Dec 10, 2026",
+  "latest": null,
+  "addedAt": "2026-12-01T05:08:51+08:00"
+}
