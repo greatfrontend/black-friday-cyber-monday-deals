@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "ShipRust",
+  "url": "https://shiprust.com/",
+  "categories": [
+    "ui-kits-starter-kits"
+  ],
+  "description": "Rust SaaS starter with authentication, billing, background jobs, and monitoring.",
+  "offer": "The lifetime license for unlimited projects is $299 instead of $999, paid once.",
+  "couponCodes": [],
+  "validity": "Ends Dec 5, 2026 at 23:59 UTC",
+  "latest": null,
+  "addedAt": "2026-11-30T13:03:00+08:00"
+}

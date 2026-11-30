@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Copyfern",
+  "url": "https://codethere.gumroad.com/l/Copyfern",
+  "categories": [
+    "productivity-tools",
+    "utilities"
+  ],
+  "description": "Organize and search clipboard history for text, links, images, files, and code on Mac.",
+  "offer": "35% off with code **CPFBF2026**. Pay $12.99 instead of $19.99.",
+  "couponCodes": [
+    "CPFBF2026"
+  ],
+  "validity": "Ends Dec 4, 2026 at 11:59 p.m. PT",
+  "latest": null,
+  "addedAt": "2026-11-30T13:03:00+08:00"
+}
