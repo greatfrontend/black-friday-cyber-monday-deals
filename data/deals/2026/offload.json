@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Offload",
+  "url": "https://aqibjaved.dev/black-friday/#offload",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Move Mac apps, their data, and developer folders to an external drive while keeping their original paths usable.",
+  "offer": "Get a lifetime license for up to 2 Macs for $4.99 instead of $7.99 with code **OFFLOADBF**.",
+  "couponCodes": [
+    "OFFLOADBF"
+  ],
+  "validity": "Ends Dec 25, 2026 at 11:59 p.m. Pacific Time",
+  "latest": null,
+  "addedAt": "2026-12-01T01:06:46+08:00"
+}

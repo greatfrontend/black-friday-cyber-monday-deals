@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "NexaPilot",
+  "url": "https://nexapilot.xyz/pricing",
+  "categories": [
+    "business-tools",
+    "finance-tools"
+  ],
+  "description": "Automate accounts receivable and payment reminders with Xero and QuickBooks Online integrations.",
+  "offer": "40% off all monthly and annual plans with code **CYBER40**. Starter is $11.40/month or $114/year.",
+  "couponCodes": [
+    "CYBER40"
+  ],
+  "validity": "Nov 29 to Dec 7, 2026",
+  "latest": null,
+  "addedAt": "2026-12-01T01:06:46+08:00"
+}
