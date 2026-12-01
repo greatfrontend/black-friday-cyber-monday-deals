@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Sweepvault",
+  "url": "https://macappkit.com/sweepvault/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Review and remove unused files on your Mac, with a 30-day vault for restoring personal files.",
+  "offer": "40% off Pro with code **BF2026**, filled in at checkout. Lifetime is $17.99 (regularly $29.99) or $7.79 for the first year (regularly $12.99).",
+  "couponCodes": [
+    "BF2026"
+  ],
+  "validity": "Ends Dec 3, 2026",
+  "latest": null,
+  "addedAt": "2026-12-01T21:20:22+08:00"
+}

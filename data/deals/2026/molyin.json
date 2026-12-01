@@ -1,7 +1,7 @@
 {
   "$schema": "../../product.schema.json",
   "name": "Molyin",
-  "url": "https://molyin.com/black-friday?utm_source=github_bfcm",
+  "url": "https://molyin.com/black-friday",
   "categories": [
     "general-ai-tools"
   ],

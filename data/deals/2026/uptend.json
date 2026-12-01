@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Uptend",
+  "url": "https://macappkit.com/uptend/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Find updates for Mac apps from direct downloads, Homebrew, and the App Store.",
+  "offer": "40% off the first year of Pro ($5.99 instead of $9.99) with code **BF2026**, filled in at checkout.",
+  "couponCodes": [
+    "BF2026"
+  ],
+  "validity": "Ends Dec 3, 2026",
+  "latest": null,
+  "addedAt": "2026-12-01T21:20:22+08:00"
+}

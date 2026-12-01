@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Loadtide",
+  "url": "https://macappkit.com/loadtide/",
+  "categories": [
+    "utilities"
+  ],
+  "description": "Mac download manager with parallel transfers, resumable downloads, and scheduling.",
+  "offer": "40% off Pro with code **BF2026**, filled in at checkout. Lifetime is $8.99 (regularly $14.99) or $4.19 for the first year (regularly $6.99).",
+  "couponCodes": [
+    "BF2026"
+  ],
+  "validity": "Ends Dec 3, 2026",
+  "latest": null,
+  "addedAt": "2026-12-01T21:20:22+08:00"
+}
