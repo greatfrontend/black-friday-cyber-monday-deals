@@ -227,6 +227,7 @@ Get a **homepage hero slot**, a **pinned deal** with a Sponsored badge, and a me
 | [BibiGPT](https://bibigpt.co/en/shop?ref=BLACKFRIDAY) | Create transcripts and summaries of articles, videos, and podcasts. | 50% off Plus and Pro, first payment, with code **BLACKFRIDAY** (applied automatically from this link): Plus yearly $142.56 → $71.28 ($5.94/mo), Pro yearly $250.56 → $125.28 | Ends Dec 1, 2026, 11:59 PM PT | ✅ |
 | [Blip AI](https://www.blipai.app/black-friday) | Use AI dictation and meeting notes in the same app. | Flat 50% off all plans, on every bill (not just the first), with code **BLACKFRIDAY2026**: Pro yearly $144 → $72/year, Pro monthly $15 → $7.50/month, for as long as you stay subscribed | Nov 23 to Dec 2, 2026, 11:59 PM PT | ✅ |
 | [Blumify](https://blumify.io/pro) | Follow mentions and interviews from leaders in technology, business, and markets. | 50% off the first year of Unlimited: $59.99 → $29.99/year, no code needed | Ends Nov 30, 2026, 23:59 PT | ✅ |
+| [Molyin](https://molyin.com/black-friday?utm_source=github_bfcm) | All-in-one AI studio for video (Seedance 2.5, Kling 4.0, Veo 3.1), images (GPT Image 2.6, Seedream 5.5), and music (Suno 6) under one credit pool. | Extra 20% off annual plans (up to 60% off monthly, from $7.99/mo) & 20% off never-expire credit packs (Plus $79.20, Max $239.20). Auto-applied at checkout | Dec 1 to Dec 8, 2026 | ✅ |
 
 <!-- category-link -->
 [View all AI tools deals](https://ctrlfriday.com/?category=general-ai-tools&year=2026#deals)
