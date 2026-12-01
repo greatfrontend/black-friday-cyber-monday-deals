@@ -1,0 +1,13 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Molyin",
+  "url": "https://molyin.com/black-friday?utm_source=github_bfcm",
+  "categories": [
+    "general-ai-tools"
+  ],
+  "description": "AI studio for creating videos, images, and music with a shared credit balance.",
+  "offer": "Extra 20% off the first year of annual plans, up to 60% less than monthly billing (from $95.90 for the first year, equivalent to $7.99/month). Also 20% off non-expiring credit packs: Plus $79.20 and Max $239.20. Discounts apply automatically at checkout.",
+  "couponCodes": [],
+  "validity": "Through Dec 8, 2026 (UTC)",
+  "latest": true
+}
