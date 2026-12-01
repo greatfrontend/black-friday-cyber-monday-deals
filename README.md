@@ -222,11 +222,11 @@ Get a **homepage hero slot**, a **pinned deal** with a Sponsored badge, and a me
 
 | **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
 | :- | :- | :- | :- | :- |
-| [Molyin](https://molyin.com/black-friday?utm_source=github_bfcm) | AI studio for creating videos, images, and music with a shared credit balance. | Extra 20% off the first year of annual plans, up to 60% less than monthly billing (from $95.90 for the first year, equivalent to $7.99/month). Also 20% off non-expiring credit packs: Plus $79.20 and Max $239.20. Discounts apply automatically at checkout. | Through Dec 8, 2026 (UTC) | ✅ |
 | [AI Limits](https://apps.apple.com/app/id6819589802) | Track usage quotas and reset times for several AI subscriptions. | Up to 67% off Lifetime (one-time purchase). iPhone/iPad: $29.99 → $9.99 with code **BLACKFRIDAY** ([redeem](https://apps.apple.com/redeem?ctx=offercodes&id=6819589802&code=BLACKFRIDAY)). Mac: $49.99 → $16.99 with code **BLACKFRIDAYMAC** ([redeem](https://apps.apple.com/redeem?ctx=offercodes&id=6819589802&code=BLACKFRIDAYMAC)). Android: $29.99 → $9.99, no code needed, Nov 27 – Dec 1. US pricing; local prices vary. Until Dec 1, 2026 | Nov 27 to Dec 1, 2026 | ✅ |
 | [AI Toolbox](https://www.ai-toolbox.co/pricing) | Organize AI chats in a browser and add search, folders, and export. | 50% off Lifetime ($49.50) and All Access Lifetime ($99.50), one-time payment, with code **BLACKFRIDAY**. Monthly, Annual and Teams not included | Ends Nov 30, 2026 | ✅ |
 | [BibiGPT](https://bibigpt.co/en/shop?ref=BLACKFRIDAY) | Create transcripts and summaries of articles, videos, and podcasts. | 50% off Plus and Pro, first payment, with code **BLACKFRIDAY** (applied automatically from this link): Plus yearly $142.56 → $71.28 ($5.94/mo), Pro yearly $250.56 → $125.28 | Ends Dec 1, 2026, 11:59 PM PT | ✅ |
 | [Blip AI](https://www.blipai.app/black-friday) | Use AI dictation and meeting notes in the same app. | Flat 50% off all plans, on every bill (not just the first), with code **BLACKFRIDAY2026**: Pro yearly $144 → $72/year, Pro monthly $15 → $7.50/month, for as long as you stay subscribed | Nov 23 to Dec 2, 2026, 11:59 PM PT | ✅ |
+| [Blumify](https://blumify.io/pro) | Follow mentions and interviews from leaders in technology, business, and markets. | 50% off the first year of Unlimited: $59.99 → $29.99/year, no code needed | Ends Nov 30, 2026, 23:59 PT | ✅ |
 
 <!-- category-link -->
 [View all AI tools deals](https://ctrlfriday.com/?category=general-ai-tools&year=2026#deals)
