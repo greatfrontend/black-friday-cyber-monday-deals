@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Fillhand",
+  "url": "https://macappkit.com/chrome/fillhand/pricing",
+  "categories": [
+    "productivity-tools"
+  ],
+  "description": "Chrome extension that fills and submits web forms row by row from Excel or CSV in 4 clicks, tracks rejected rows, and runs 100% locally.",
+  "offer": "40% off all Pro plans with code **CYBER40** (auto-applied at checkout): Lifetime **$59.40** (was $99), Yearly $41.40 (was $69), Monthly $5.39 (was $8.99).",
+  "couponCodes": [
+    "CYBER40"
+  ],
+  "validity": "Through Dec 8, 2026 (UTC)",
+  "latest": true,
+  "addedAt": "2026-12-01T19:18:00+07:00"
+}
