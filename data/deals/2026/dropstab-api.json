@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "DropsTab API",
+  "url": "https://dropstab.com/products/commercial-api",
+  "categories": [
+    "developer-tools",
+    "finance-tools"
+  ],
+  "description": "Access crypto market data, token unlocks, vesting schedules, and fundraising rounds through an API.",
+  "offer": "40% off annual plans compared with paying monthly. Basic is $137 for the year instead of $228. Applied automatically at checkout.",
+  "couponCodes": [],
+  "validity": "Ends Dec 7, 2026 at 12:00 UTC",
+  "latest": null,
+  "addedAt": "2026-12-01T17:12:14+08:00"
+}
