@@ -1,16 +1,14 @@
 {
   "$schema": "../../product.schema.json",
   "name": "GitKraken",
-  "url": "https://www.gitkraken.com/pricing",
+  "url": "https://www.gitkraken.com/cyber-monday-exp-2026",
   "categories": [
     "developer-tools"
   ],
   "description": "Devtools that simplify & supercharge Git",
-  "offer": "**BLACKFRIDAY2026** - 60% off the first year",
-  "couponCodes": [
-    "BLACKFRIDAY2026"
-  ],
-  "validity": "-",
+  "offer": "60% off eligible new seats for existing Pro, Advanced, or Business organizations. The discount applies when you add seats through the offer page.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026 at 11:59 p.m. MST",
   "latest": true,
   "addedAt": "2026-11-24T13:29:23+08:00"
 }

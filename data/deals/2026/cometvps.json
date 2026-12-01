@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "CometVPS",
+  "url": "https://cometvps.com/black-friday",
+  "categories": [
+    "developer-infrastructure"
+  ],
+  "description": "NVMe VPS and dedicated server hosting.",
+  "offer": "Annual VPS plans start at $12.99 for 1 vCPU, 1 GB RAM, 20 GB NVMe storage, and 2 TB transfer. Dedicated servers start at $99.99 per year.",
+  "couponCodes": [],
+  "validity": "Ends Dec 6, 2026 at 11:59 p.m. CT",
+  "latest": null,
+  "addedAt": "2026-12-01T13:11:06+08:00"
+}

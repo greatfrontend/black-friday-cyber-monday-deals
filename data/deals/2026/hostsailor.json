@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "HostSailor",
+  "url": "https://hostsailor.com/blackfridaydeals",
+  "categories": [
+    "developer-infrastructure"
+  ],
+  "description": "KVM VPS, dedicated servers, shared hosting, and reseller hosting.",
+  "offer": "70% off eligible KVM VPS, shared, reseller, and budget dedicated plans with code **BFCM2026**.",
+  "couponCodes": [
+    "BFCM2026"
+  ],
+  "validity": "Ends Dec 2, 2026",
+  "latest": null,
+  "addedAt": "2026-12-01T13:11:06+08:00"
+}

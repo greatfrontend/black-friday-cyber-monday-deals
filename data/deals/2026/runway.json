@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Runway",
+  "url": "https://runway.com/code-terms/bf2-yearly-30off-terms",
+  "categories": [
+    "design-tools",
+    "general-ai-tools"
+  ],
+  "description": "Generate and edit video and images with AI tools.",
+  "offer": "30% off the first year of Standard, Pro, or Max for eligible new plans and upgrades. Applied at checkout.",
+  "couponCodes": [],
+  "validity": "Ends Dec 1, 2026 at 11:59 p.m. PT",
+  "latest": null,
+  "addedAt": "2026-12-01T13:11:06+08:00"
+}

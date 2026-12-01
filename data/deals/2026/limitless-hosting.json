@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Limitless Hosting",
+  "url": "https://limitlesshost.net/black-friday/",
+  "categories": [
+    "developer-infrastructure"
+  ],
+  "description": "Shared, reseller, and VPS hosting with servers in the U.S., Europe, the U.K., and Singapore.",
+  "offer": "60% off eligible annual hosting with code **BF2026**, starting at $6.72 per year. Eligible KVM VPS plans are 40% off with **BF2026VPS**, starting at $25.20 per year.",
+  "couponCodes": [
+    "BF2026",
+    "BF2026VPS"
+  ],
+  "validity": "Ends Dec 1, 2026",
+  "latest": null,
+  "addedAt": "2026-12-01T13:11:06+08:00"
+}

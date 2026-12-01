@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "TradingView",
+  "url": "https://www.tradingview.com/black-friday/",
+  "categories": [
+    "finance-tools"
+  ],
+  "description": "Market charts, screeners, and alerts.",
+  "offer": "30% off Essential, 40% off Plus, 70% off Premium, and 80% off Ultimate on annual plans. Website purchases include one extra month.",
+  "couponCodes": [],
+  "validity": "Ends Dec 2, 2026 at 11:59 p.m. PT",
+  "latest": null,
+  "addedAt": "2026-12-01T13:11:06+08:00"
+}

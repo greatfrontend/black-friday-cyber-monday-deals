@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "CentrixNodes",
+  "url": "https://centrixnodes.net/let-deals/2",
+  "categories": [
+    "developer-infrastructure"
+  ],
+  "description": "Virtual servers for hosting applications and development environments.",
+  "offer": "1 GB VPS for $10 per year at checkout, with 1 vCPU, 10 GB storage, and 20 TB transfer.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-12-01T13:11:06+08:00"
+}

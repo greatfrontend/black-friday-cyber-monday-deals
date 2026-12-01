@@ -1,0 +1,18 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Raycast Pro",
+  "url": "https://www.raycast.com/blog/black-friday-2026",
+  "categories": [
+    "productivity-tools",
+    "desktop-customization"
+  ],
+  "description": "Launch apps, search your files, and automate desktop workflows.",
+  "offer": "New annual subscribers get 30% off Individual Pro or Teams Pro with **BFPRO**, or 15% off Individual Pro+ with **BFPROPLUS**.",
+  "couponCodes": [
+    "BFPRO",
+    "BFPROPLUS"
+  ],
+  "validity": "Ends Dec 1, 2026 at 23:59 UTC",
+  "latest": null,
+  "addedAt": "2026-12-01T13:11:06+08:00"
+}

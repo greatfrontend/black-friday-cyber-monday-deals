@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Kanko",
+  "url": "https://getkanko.com/",
+  "categories": [
+    "developer-tools",
+    "design-tools"
+  ],
+  "description": "Capture and annotate a region of your Mac screen and hand it off to an AI assistant with a prompt.",
+  "offer": "$5 one-time for the full license during Cyber Monday week.",
+  "couponCodes": [],
+  "validity": "Ends Dec 4, 2026 at 11:59 p.m. PT",
+  "latest": null,
+  "addedAt": "2026-12-01T13:11:06+08:00"
+}

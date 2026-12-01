@@ -104,7 +104,7 @@ Get a **homepage hero slot**, a **pinned deal** with a Sponsored badge, and a me
 | **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
 | :- | :- | :- | :- | :- |
 | [BucketMate](https://bucketmate.app/pricing?ref=greatfrontend) | A Finder-style S3-compatible manager for macOS. | **BF2026** - 40% off lifetime licenses | Nov 2 to Dec 1, 2026 | ✅ |
-| [GitKraken](https://www.gitkraken.com/pricing) | Devtools that simplify & supercharge Git | **BLACKFRIDAY2026** - 60% off the first year | - | ✅ |
+| [GitKraken](https://www.gitkraken.com/cyber-monday-exp-2026) | Devtools that simplify & supercharge Git | 60% off eligible new seats for existing Pro, Advanced, or Business organizations. The discount applies when you add seats through the offer page. | Ends Dec 1, 2026 at 11:59 p.m. MST | ✅ |
 | [LocalCan](https://www.localcan.com/) | Develop apps with Public URLs and .local domains | 50% off the first year of Solo or Pro with **BF50**, or Lifetime for $69 (was $99) with **LIFETIME69** | Ends Dec 1 | ✅ |
 | [Proxyman](https://proxyman.com/) | Best-in-class native macOS app to capture, decrypt, and mock your HTTP(s) requests/ responses with powerful debugging tools | 30% off all plans with code **BF2026** | Nov 19 to Dec 3, 2026 | ✅ |
 | [RunJS](https://runjs.app/) | The JavaScript playground for your desktop | **BLACKFRIDAY2026** - 30% off | Ends about Dec 2 | ✅ |

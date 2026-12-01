@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "DartNode",
+  "url": "https://dartnode.com/warehouse-deals/293/claim",
+  "categories": [
+    "developer-infrastructure"
+  ],
+  "description": "VPS and dedicated servers for hosting applications.",
+  "offer": "VPS-1 is $10 per year for 1 vCPU, 1 GB RAM, 10 GB storage, and IPv6. Add IPv4 for $2 per year. Renews at the same price.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026 at 11:59 p.m. CST",
+  "latest": null,
+  "addedAt": "2026-12-01T13:11:06+08:00"
+}

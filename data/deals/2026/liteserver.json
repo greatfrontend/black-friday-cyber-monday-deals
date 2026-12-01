@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "LiteServer",
+  "url": "https://clients.liteserver.nl/store/black-friday-deals-2026",
+  "categories": [
+    "developer-infrastructure"
+  ],
+  "description": "Ryzen VPS hosting with NVMe storage and unmetered transfer.",
+  "offer": "Black Friday Ryzen 9950X VPS plans start at €69 per year for 2 vCPUs, 2 GB RAM, and 60 GB NVMe storage. Limited availability.",
+  "couponCodes": [],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-12-01T13:11:06+08:00"
+}

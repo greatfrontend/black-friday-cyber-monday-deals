@@ -1,7 +1,7 @@
 {
   "$schema": "../../product.schema.json",
   "name": "Sip",
-  "url": "https://sipapp.io/blackfriday/",
+  "url": "https://sipapp.io/cybermonday/",
   "categories": [
     "design-tools"
   ],

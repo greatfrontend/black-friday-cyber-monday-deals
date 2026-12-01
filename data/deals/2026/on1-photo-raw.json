@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "ON1 Photo RAW",
+  "url": "https://www.on1.com/landing/cyber-week/",
+  "categories": [
+    "design-tools"
+  ],
+  "description": "Organize and edit RAW photos on Mac and Windows.",
+  "offer": "One-time licenses are $59.99 for Photo RAW 2027 or $109.99 for Photo RAW MAX 2027.",
+  "couponCodes": [],
+  "validity": "Ends Nov 30, 2026 at 11:59 p.m. PT",
+  "latest": null,
+  "addedAt": "2026-12-01T13:11:06+08:00"
+}
