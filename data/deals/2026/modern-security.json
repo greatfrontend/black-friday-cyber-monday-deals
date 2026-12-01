@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Modern Security AI Security Certification",
+  "url": "https://www.modernsecurity.io/courses/ai-security-certification",
+  "categories": [
+    "developer-courses"
+  ],
+  "description": "Hands-on AI security training from instructors who have presented at NorthSec, DEF CON, and Black Hat.",
+  "offer": "20% off with code **msec-bf20** at checkout",
+  "couponCodes": [
+    "msec-bf20"
+  ],
+  "validity": "Ends Jan 4, 2027",
+  "latest": null
+}
