@@ -75,7 +75,7 @@ Get a **homepage hero slot**, a **pinned deal** with a Sponsored badge, and a me
 
 | **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
 | :- | :- | :- | :- | :- |
-| [GreatFrontEnd Interviews](https://greatfrontend.com/?ref=bfcm&gnrs=bfcm) | Complete front end interview prep platform built by ex-FAANG engineers. 500+ practice questions across coding, UI, system design with detailed solutions. By the author of Blind 75 | 30% off all plans with code **CM30** for Cyber Monday, on top of the lifetime and bundle discounts already on the site (bundle: 51% off list price) | Ends Dec 1 | ✅ |
+| [GreatFrontEnd Interviews](https://greatfrontend.com/?ref=bfcm&gnrs=bfcm) | Complete front end interview prep platform built by ex-FAANG engineers. 500+ practice questions across coding, UI, system design with detailed solutions. By the author of Blind 75 | 30% off all plans with code **CM30** for Cyber Monday, on top of the lifetime and bundle discounts already on the site (bundle: 51% off list price) | Limited time | ✅ |
 | [Design Gurus](https://www.designgurus.io/?aff=kJSIoU) | One-stop portal For tech interviews. By the creators of Grokking the System Design Interview | Thanksgiving Sale: 70% off everything, 90% off the All Courses bundle | Ends about Nov 27 | ✅ |
 | [Educative](https://www.educative.io/?aff=x23W) | Offers interactive text-based courses on coding interviews, system design, and software engineering | Up to 60% off; Unlimited annual plans 55% off | - | ✅ |
 | [ByteByteGo](https://bytebytego.com/?fpr=techinterviewhandbook) | Visual system design, coding and ML interview courses by Alex Xu | 50% off launch sale: lifetime $499 (was $999), one year $189 (was $399) | - | ✅ |
@@ -90,11 +90,11 @@ Get a **homepage hero slot**, a **pinned deal** with a Sponsored badge, and a me
 
 | **Name** | **Description** | **Deal details** | **Validity** | **Latest** |
 | :- | :- | :- | :- | :- |
-| [GreatFrontEnd Interviews](https://greatfrontend.com/?ref=bfcm&gnrs=bfcm) | Complete front end interview prep platform built by ex-FAANG engineers. 500+ practice questions across coding, UI, system design with detailed solutions. By the author of Blind 75 | 30% off all plans with code **CM30** for Cyber Monday, on top of the lifetime and bundle discounts already on the site (bundle: 51% off list price) | Ends Dec 1 | ✅ |
+| [GreatFrontEnd Interviews](https://greatfrontend.com/?ref=bfcm&gnrs=bfcm) | Complete front end interview prep platform built by ex-FAANG engineers. 500+ practice questions across coding, UI, system design with detailed solutions. By the author of Blind 75 | 30% off all plans with code **CM30** for Cyber Monday, on top of the lifetime and bundle discounts already on the site (bundle: 51% off list price) | Limited time | ✅ |
 | [Design Gurus](https://www.designgurus.io/?aff=kJSIoU) | One-stop portal For tech interviews. By the creators of Grokking the System Design Interview | Thanksgiving Sale: 70% off everything, 90% off the All Courses bundle | Ends about Nov 27 | ✅ |
 | [Educative](https://www.educative.io/?aff=x23W) | Offers interactive text-based courses on coding interviews, system design, and software engineering | Up to 60% off; Unlimited annual plans 55% off | - | ✅ |
 | [ByteByteGo](https://bytebytego.com/?fpr=techinterviewhandbook) | Visual system design, coding and ML interview courses by Alex Xu | 50% off launch sale: lifetime $499 (was $999), one year $189 (was $399) | - | ✅ |
-| [GreatFrontEnd Projects](https://greatfrontend.com/projects?ref=bfcm&gnrs=bfcm) | A platform to build high quality project challenges with beautiful & modular designs, guided by ex-FAANG senior engineers and an active community | Extra 30% off all Projects plans with code **CM30** for Cyber Monday, on top of the existing plan and bundle discounts | Ends Dec 1 | ✅ |
+| [GreatFrontEnd Projects](https://greatfrontend.com/projects?ref=bfcm&gnrs=bfcm) | A platform to build high quality project challenges with beautiful & modular designs, guided by ex-FAANG senior engineers and an active community | Extra 30% off all Projects plans with code **CM30** for Cyber Monday, on top of the existing plan and bundle discounts | Limited time | ✅ |
 
 <!-- category-link -->
 [View all Developer courses deals](https://ctrlfriday.com/?category=developer-courses&year=2026#deals)
