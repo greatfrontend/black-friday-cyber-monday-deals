@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "AgentCeres",
+  "url": "https://agentceres.com/pricing",
+  "categories": [
+    "marketing-seo",
+    "business-tools"
+  ],
+  "description": "Build and host a website and manage SEO, social posts, ads, and sales outreach with AI tools.",
+  "offer": "Up to 60% off. For the first three months, Basic is $9/month (regularly $15), Pro is $19.50/month (regularly $39), and Business is $39.60/month (regularly $99). Annual offers cover the full first year.",
+  "couponCodes": [],
+  "validity": "Ends Dec 5, 2026 at 11:59 p.m. PT",
+  "latest": null,
+  "addedAt": "2026-12-03T17:42:06+08:00"
+}
