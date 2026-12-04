@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Taskade Genesis",
+  "url": "https://www.taskade.com/pricing",
+  "categories": [
+    "general-ai-tools",
+    "business-tools"
+  ],
+  "description": "Build and host apps such as dashboards, client portals, and booking pages from prompts, with AI agents and automations.",
+  "offer": "30% off eligible subscriptions with code **CYBER** at checkout.",
+  "couponCodes": [
+    "CYBER"
+  ],
+  "validity": "-",
+  "latest": null,
+  "addedAt": "2026-12-04T09:42:28+08:00"
+}
