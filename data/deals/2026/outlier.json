@@ -1,14 +1,16 @@
 {
   "$schema": "../../product.schema.json",
   "name": "Outlier",
-  "url": "https://outlier.host/",
+  "url": "https://outlier.host/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026",
   "categories": [
     "general-ai-tools"
   ],
-  "description": "Mac app for running AI chat and research locally.",
-  "offer": "Outlier Lifetime is $16.99 once, then returns to $39. No code needed.",
-  "couponCodes": [],
-  "validity": "Ends Dec 2, 2026",
+  "description": "Mac app for running AI chat, research and a coding agent locally, offline.",
+  "offer": "50% off with code **HOLIDAY**, ends 31 Dec. $39 one-time on the pricing page.",
+  "couponCodes": [
+    "HOLIDAY"
+  ],
+  "validity": "Ends Dec 31, 2026, midnight Eastern",
   "latest": null,
   "addedAt": "2026-11-28T11:35:40+08:00"
 }

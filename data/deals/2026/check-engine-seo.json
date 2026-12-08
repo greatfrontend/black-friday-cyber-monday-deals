@@ -1,15 +1,17 @@
 {
   "$schema": "../../product.schema.json",
   "name": "Check Engine SEO",
-  "url": "https://checkengineseo.com/",
+  "url": "https://checkengineseo.com/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026",
   "categories": [
     "marketing-seo",
     "developer-tools"
   ],
-  "description": "Desktop app for auditing website SEO and finding technical issues.",
-  "offer": "$19.99 once through December 2, then $39.",
-  "couponCodes": [],
-  "validity": "Ends Dec 2, 2026",
+  "description": "Desktop app for auditing website SEO and finding technical issues, on Mac and Windows.",
+  "offer": "50% off with code **HOLIDAY**, ends 31 Dec. $39 one-time on the pricing page.",
+  "couponCodes": [
+    "HOLIDAY"
+  ],
+  "validity": "Ends Dec 31, 2026, midnight Eastern",
   "latest": null,
   "addedAt": "2026-11-28T11:35:40+08:00"
 }
