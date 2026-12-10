@@ -121,6 +121,7 @@ Get a **homepage hero slot**, a **pinned deal** with a Sponsored badge, and a me
 | [Hosting.com](https://hosting.com/black-friday/) | Managed web hosting, WordPress plans, VPS and dedicated servers. | Up to 89% off eligible 12-month web hosting plans. Starter is $1.49/month for the first year when paid upfront. | Ends Nov 30, 2026 | ✅ |
 | [Hostinger](https://www.hostinger.com/black-friday) | Web hosting with WordPress, website builder and VPS plans. | Up to 85% off 48-month hosting plans, plus 2x Hostinger credits | Oct 19 to Dec 14, 2026 | ✅ |
 | [Pulsetic](https://pulsetic.com/black-friday/) | Uptime monitoring and status pages for websites. | 40% off the first year of a yearly plan or the first month of a monthly plan with code **KEEPITGREEN40** | Ends Tue Dec 1, 11:59 pm PT | ✅ |
+| [Sendtern](https://sendtern.com/pricing?promo=GITHUB30&utm_source=ctrlfriday&utm_medium=deals) | Transactional email API and SMTP platform (1-line Resend drop-in from $3/mo + permanent Free tier). | **30% off** first month or first year on any paid plan (from $2.10/mo) with code **GITHUB30** | Until Jan 31, 2027 | ✅ |
 
 <!-- category-link -->
 [View all Developer infra deals](https://ctrlfriday.com/?category=developer-infrastructure&year=2026#deals)
