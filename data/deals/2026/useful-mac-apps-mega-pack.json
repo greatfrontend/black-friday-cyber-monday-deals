@@ -1,0 +1,14 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Useful Mac Apps Mega Pack",
+  "url": "https://usefulmacapps.com/mega-pack",
+  "categories": [
+    "productivity-tools",
+    "utilities"
+  ],
+  "description": "Five native Mac apps for notes, offline email search, tasks, web apps in a side panel, and everyday fixes. 7-day free trial of each, no subscription.",
+  "offer": "42% off buying them separately: $34.99 once for all five ($59.95 → $34.99), no code needed",
+  "couponCodes": [],
+  "validity": "Until about Jan 15, 2027",
+  "latest": null
+}
