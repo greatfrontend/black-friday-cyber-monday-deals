@@ -1,7 +1,7 @@
 {
   "$schema": "../../product.schema.json",
   "name": "12happy",
-  "url": "https://www.12hpy.com/pricing?ref=greatfrontend#happy40",
+  "url": "https://www.12hpy.com/deals/holiday?ref=greatfrontend",
   "categories": [
     "developer-infrastructure"
   ],
