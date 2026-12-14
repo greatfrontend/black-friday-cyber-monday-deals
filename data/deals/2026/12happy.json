@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "12happy",
+  "url": "https://www.12hpy.com/deals/holiday?ref=greatfrontend",
+  "categories": [
+    "developer-infrastructure"
+  ],
+  "description": "Uptime monitoring and status pages for websites, APIs and cron jobs, with alerts by email, Slack, Telegram, SMS or push.",
+  "offer": "40% off your first year of Pro, billed yearly, with code **HAPPY40**: $86.40 instead of $144 ($7.20 a month), then $144 a year. For any new yearly Pro subscription",
+  "couponCodes": [
+    "HAPPY40"
+  ],
+  "validity": "Ends Dec 31, 2026 at 23:59 UTC",
+  "latest": true,
+  "addedAt": "2026-12-14T19:11:08+08:00"
+}
