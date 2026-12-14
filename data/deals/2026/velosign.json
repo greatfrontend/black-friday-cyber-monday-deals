@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "VeloSign: Fill & Sign PDF",
+  "url": "https://apps.apple.com/us/app/velosign-fill-sign-pdf/id6846526528",
+  "categories": [
+    "productivity-tools",
+    "utilities"
+  ],
+  "description": "Private on-device iOS PDF signer, form filler, scanner and Wi-Fi Mac/PC transfer with 24 signature fonts, 1-tap autofill and SHA-256 audit certificates.",
+  "offer": "100% OFF Lifetime Pro in-app purchase ($49.99 \u2192 $0.00 FREE). No code needed",
+  "couponCodes": [],
+  "validity": "Dec 14 to Dec 17, 2026 (08:00 UTC)",
+  "latest": true,
+  "addedAt": "2026-12-15T00:00:00+08:00"
+}
