@@ -1,0 +1,17 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "DrawLesson: AR Drawing Sketch",
+  "url": "https://apps.apple.com/us/app/drawlesson-ar-drawing-sketch/id6751968283",
+  "categories": [
+    "design-tools",
+    "miscellaneous"
+  ],
+  "description": "Step-by-step guided drawing studio with AR camera paper tracing, Text-to-Tutorial AI breakdowns, and printable A4 worksheets.",
+  "offer": "1-Month Free Pro Offer Code DRAWLESSONFREE (500 redemptions, expires Dec 18, 2026; 1 month free, not lifetime)",
+  "couponCodes": [
+    "DRAWLESSONFREE"
+  ],
+  "validity": "Dec 15 to Dec 18, 2026 (08:00 UTC)",
+  "latest": true,
+  "addedAt": "2026-12-15T02:00:00+08:00"
+}
