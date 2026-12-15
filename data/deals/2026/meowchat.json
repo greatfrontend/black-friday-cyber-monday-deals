@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "MeowChat: Cat Translator & Toy",
+  "url": "https://apps.apple.com/us/app/meowchat-cat-translator-toy/id6469098971",
+  "categories": [
+    "utilities",
+    "miscellaneous"
+  ],
+  "description": "AI-assisted cat meow translator, interactive cat soundboard and daily cat mood journal for iPhone and iPad.",
+  "offer": "100% OFF Lifetime Remove Ads in-app purchase ($4.99 \u2192 $0.00 FREE, permanent ad-free mode; separate from optional VIP subscription). No code needed",
+  "couponCodes": [],
+  "validity": "Dec 14 to Dec 17, 2026 (08:00 UTC)",
+  "latest": true,
+  "addedAt": "2026-12-15T00:00:00+08:00"
+}
