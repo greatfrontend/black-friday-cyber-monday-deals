@@ -1,0 +1,16 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "AppSec.training",
+  "url": "https://appsec.training",
+  "categories": [
+    "developer-courses"
+  ],
+  "description": "Application security, DevSecOps and secure SDLC training on the web.",
+  "offer": "50% off all courses with code **XMAS50**",
+  "couponCodes": [
+    "XMAS50"
+  ],
+  "validity": "Ends Jan 1, 2027; timezone not stated",
+  "latest": null,
+  "addedAt": "2026-12-28T04:21:38Z"
+}
