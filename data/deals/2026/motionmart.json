@@ -1,0 +1,15 @@
+{
+  "$schema": "../../product.schema.json",
+  "name": "Motionmart",
+  "url": "https://motionmart.store/pricing?promo=DEV50",
+  "categories": [
+    "ui-kits-starter-kits"
+  ],
+  "description": "Animated components, landing pages, website kits and app UI kits for React, Next.js, Vue, HTML, Tailwind and Motion.",
+  "offer": "50% off the first month of All-access with code **DEV50**. It renews at the regular price",
+  "couponCodes": [
+    "DEV50"
+  ],
+  "validity": "Jan 1 to Feb 28, 2027, 23:59 UTC",
+  "latest": null
+}
