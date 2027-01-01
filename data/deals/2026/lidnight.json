@@ -1,16 +1,14 @@
 {
   "$schema": "../../product.schema.json",
   "name": "Lidnight",
-  "url": "https://lidnight.app/en/buy/",
+  "url": "https://lidnight.app/en/buy/?from=sad-c-ctrlfri",
   "categories": [
-    "ai-powered-tools-for-developers"
+    "productivity-tools"
   ],
-  "description": "Keep a MacBook running with its lid closed and monitor coding agent activity.",
-  "offer": "50% off with code **BF50**",
-  "couponCodes": [
-    "BF50"
-  ],
-  "validity": "Nov 23 to Dec 1, 2026",
+  "description": "Mac menu bar app that keeps a MacBook awake with the lid closed while AI coding agents run.",
+  "offer": "New Year sale: 50% off the one-time license ($9.99 → $5.00; 3-Mac $14.99 → $7.50). No code needed. The discount applies automatically.",
+  "couponCodes": [],
+  "validity": "Jan 1 to Jan 16, 2027",
   "latest": true,
-  "addedAt": "2026-11-27T17:41:40+08:00"
+  "addedAt": "2027-01-01T00:00:00Z"
 }
